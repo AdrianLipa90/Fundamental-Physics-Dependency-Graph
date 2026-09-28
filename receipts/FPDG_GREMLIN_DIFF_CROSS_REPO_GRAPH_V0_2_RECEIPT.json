@@ -1,0 +1,50 @@
+{
+  "schema": "FPDG_GREMLIN_DIFF_CROSS_REPO_GRAPH_V0_2_RECEIPT",
+  "date": "2026-09-28",
+  "branch": "candidate/gremlin-diff-crossrepo-graph-v0.2-20260928",
+  "branch_head_before_receipt": "300d1c1d08cb8c6f21ac1943b022e69753f7fdff",
+  "graph_path": "candidate/FPDG_GREMLIN_DIFF_CROSS_REPO_GRAPH_V0_2.json",
+  "graph_blob_sha": "57c6221384e195dca80df63bfe622978bb98f808",
+  "validation": {
+    "status": "PASS",
+    "failures": [],
+    "sources": 21,
+    "candidate_laws": 8,
+    "edges": 47,
+    "graph_blob_sha": "57c6221384e195dca80df63bfe622978bb98f808",
+    "branch_head_before_receipt": "300d1c1d08cb8c6f21ac1943b022e69753f7fdff"
+  },
+  "noema_tether": {
+    "status": "ACTIVE",
+    "failures": []
+  },
+  "live_gremlin": {
+    "authority": "CANDIDATE_ONLY",
+    "route_species": [
+      "OWL",
+      "SPIDER",
+      "HOUND"
+    ],
+    "first_pass_events": [
+      "gremlin:whisper:sha256:3492bcc0518bf355c2ff81808a23130075a32dedc997d59d13ab963a4f4f004d",
+      "gremlin:whisper:sha256:28cc1178d837d9a01675ff56358c00e13a7f5b8acb0516e342163edcfbf96dde",
+      "gremlin:whisper:sha256:0969e079b10a5ae0905a63e4671d83a97a7f974303d0f0171bc6a50360f47bb6",
+      "gremlin:whisper:sha256:8f6df76fca5302abbf2c8d9498a0d58285e114415c2b4199edbed4c08c9f4418"
+    ],
+    "second_pass_source_event": "gremlin:whisper:sha256:582bb1dc4f994e77ebd289363640f570de2f0051ad3ba2132400d064a3c76772",
+    "second_pass_audit_event": "gremlin:whisper:sha256:51b8811c1229590b126af9b87ccaeffe64d44934ac88a4f4d242203a00e7e5fc",
+    "second_pass_phase_attention": [
+      "noema-phasenav-core",
+      "flatten_into_t36",
+      "observation",
+      "selection"
+    ]
+  },
+  "authority": {
+    "canon_allowed": false,
+    "main_mutated": false,
+    "merge_performed": false,
+    "federation_changed": false,
+    "candidate_edges_propagate_invalidation": false
+  }
+}
