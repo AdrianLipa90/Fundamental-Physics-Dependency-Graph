@@ -1,0 +1,154 @@
+{
+  "schema": "FPDG_BIONTOLOGY_NEW_FUNCTION_EXECUTION_V0_1",
+  "status": "PASS_CANDIDATE_ONLY",
+  "date": "2026-09-28",
+  "authority": {
+    "canon_allowed": false,
+    "main_mutation": false,
+    "candidate_only": true
+  },
+  "source_pins": {
+    "repo": "AdrianLipa90/BIONTOLOGY",
+    "branch": "integration/relational-phase-v0.2-reconciled-20260928",
+    "phase_py_blob": "94901bf3d4a98ef76743d7e46ccb9f677eeec3c0",
+    "word_graph_py_blob": "a24336a709cf716ed503c8bc36d2907f54822179",
+    "control_py_blob": "02daf9c18251aa9e003878e44f9c074e10c3e9b3",
+    "experiments_py_blob": "ceadf8230028c16ebb3a7576cfb6699fedc583c3",
+    "arpl_fixture_blob": "7093262e1a8f737e583e890f9f48c3ff3a4ae068",
+    "test_word_graph_blob": "13cfe7fcdc69fc8283fd471a08c649405e6de1cb",
+    "test_experiments_blob": "ebce9846567a0a38d3759e688a3dab2656aa3985"
+  },
+  "executed_api": [
+    "merge_many_congruences",
+    "joint_hit_density",
+    "RelationalPhaseLaw.retarget_time_origin",
+    "PhaseWordGraph.time_shift_offset_to",
+    "build_phase_word_graph",
+    "quotient_phase_word_graph_by_behavior",
+    "run_matched_permutation_experiment"
+  ],
+  "execution_mode": "source-exact local reconstruction from pinned repository files; deterministic Python replay",
+  "results": {
+    "finite_modular_joint": {
+      "compatible": {
+        "channels": [
+          "1 mod 2",
+          "1 mod 3",
+          "2 mod 5"
+        ],
+        "merged_congruence": "7 mod 30",
+        "joint_hit_density": "1/30"
+      },
+      "incompatible": {
+        "channels": [
+          "0 mod 2",
+          "1 mod 4"
+        ],
+        "merged_congruence": null,
+        "joint_hit_density": "0"
+      }
+    },
+    "arpl_word_graphs": {
+      "h6": {
+        "common_modulus": 90,
+        "minimal_word_period": 90,
+        "distinct_words": 34,
+        "collision_probability": "1/27",
+        "effective_word_count": "27"
+      },
+      "h12": {
+        "common_modulus": 90,
+        "minimal_word_period": 90,
+        "distinct_words": 34,
+        "collision_probability": "1/27",
+        "effective_word_count": "27"
+      },
+      "h18": {
+        "common_modulus": 180,
+        "minimal_word_period": 180,
+        "distinct_words": 55,
+        "collision_probability": "427/16200",
+        "effective_word_count": "16200/427"
+      },
+      "h30": {
+        "common_modulus": 180,
+        "minimal_word_period": 180,
+        "distinct_words": 52,
+        "collision_probability": "139/5400",
+        "effective_word_count": "5400/139"
+      },
+      "h42": {
+        "common_modulus": 180,
+        "minimal_word_period": 180,
+        "distinct_words": 26,
+        "collision_probability": "773/16200",
+        "effective_word_count": "16200/773"
+      }
+    },
+    "time_origin_gauge": {
+      "h6_to_h12_tick_offset": 1,
+      "h6_to_h18_tick_offset": null,
+      "canonical_235_fixture_retarget_plus_one": {
+        "detected_offset": 1,
+        "node_multiset_preserved": true,
+        "edge_multiset_preserved": true,
+        "minimal_period_preserved": true
+      }
+    },
+    "behavior_quotient_controls": {
+      "identity_three_operator": {
+        "syntactic_word_count": 4,
+        "behavior_class_count": 1,
+        "behavioral_period": 1
+      },
+      "add_bridge_path_memory": {
+        "syntactic_word_count": 2,
+        "behavior_class_count": 2,
+        "behavioral_period": 2,
+        "tick_classes": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      }
+    },
+    "matched_permutation_null": {
+      "fixture": "D/T/C relation-count maximize at observation tick 5",
+      "total_permutations": 6,
+      "phase_permutation": [
+        1,
+        0,
+        2
+      ],
+      "phase_score": 1,
+      "controls_better_than_phase": 3,
+      "controls_equal_to_phase": 2,
+      "controls_worse_than_phase": 0,
+      "phase_is_unique_optimum": false
+    }
+  },
+  "exact_reductions": {
+    "finite_modular_joint_support": "DECIDABLE_BY_GENERALIZED_CRT",
+    "time_origin_equivalence": "DECIDABLE_BY_FULL_CLOCK_CYCLIC_SHIFT",
+    "syntactic_vs_behavioral_complexity": "DECIDABLE_ON_DECLARED_FINITE_VALIDATION_DOMAIN",
+    "phase_order_utility": "NOT_DERIVED; MUST_PASS_MATCHED_NULL"
+  },
+  "gremlin_live": {
+    "tether_status": "ACTIVE",
+    "source_event": "gremlin:whisper:sha256:e66ad252c360b514450f42cfa888370c444cfa8b85c2c5995043789ebda9a560",
+    "audit_event": "gremlin:whisper:sha256:515c1d35248ef921a3c8079a55ae2b0022580d87f5207c0462528469a3c0be2a",
+    "route_species": [
+      "OWL",
+      "SPIDER",
+      "RAVEN",
+      "HOUND"
+    ],
+    "phase_attention_terms": [
+      "physical"
+    ],
+    "query_execution_authority": false
+  }
+}
