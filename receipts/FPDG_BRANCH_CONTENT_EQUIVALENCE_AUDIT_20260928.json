@@ -1,0 +1,130 @@
+{
+  "schema": "FPDG_BRANCH_CONTENT_EQUIVALENCE_AUDIT_V1",
+  "date": "2026-09-28",
+  "authority": "CANDIDATE_ONLY",
+  "frozen_main": "3b2e917e83b414d230939fbca2e13e0c9846e63c",
+  "frozen_non_main_branch_count": 29,
+  "method": [
+    "compare each non-main tip ancestry against frozen main",
+    "for every ahead>0/diverged tip compare recursive tree path->blob map against frozen main",
+    "separate absent paths from same-path older/different blobs",
+    "do not infer semantic equivalence from ancestry alone",
+    "do not promote candidate overlays into canonical DAG"
+  ],
+  "ancestry_contained_ahead_zero": [
+    "audit/dependency-export-refresh-20260921",
+    "consolidate/all-retained-branch-payloads-20260922-final",
+    "feat/canonical-fundamental-dag-v0.1",
+    "feat/global-spacetime-closure-ledger-v0.2",
+    "feat/gremlin-pain-localizer-v0.1",
+    "feat/platonic-ramanujan-crossrepo-interface-20260911",
+    "fix/refresh-upstream-repository-heads-20260905",
+    "fix/soh-freshness-lock-v0.4",
+    "integrate/global-gr-production-bundle-current-main-20260831",
+    "integrate/global-spacetime-federation-current-main-20260831",
+    "integrate/idt-tir-state-vertex-binding-current-main-20260831",
+    "policy/no-ai-training-without-license-20260917",
+    "sync/fundamental-stack-20260919"
+  ],
+  "ancestry_diverged_but_no_paths_absent_from_main": [
+    "candidate/600cell-working-layer-v0.1-20260911",
+    "feat/global-gr-production-witness-bundle-v0.1",
+    "feat/global-spacetime-closure-ledger-v0.1",
+    "feat/idt-tir-state-vertex-binding-v0.1",
+    "feat/mod6pi-c3-pauli-dependency-crosswalk-v0.1",
+    "feat/resonant-chemistry-nucleon-federation-v0.1",
+    "feat/rfc-f0-f13-federation-v0.1",
+    "formalize/lean-proof-gates-v0.1",
+    "integrate/relational-phase-observation-v0.1",
+    "sync/physical-realization-frontier-20260919",
+    "sync/source-head-refresh-20260919-2205"
+  ],
+  "subsumed_unique_payload": [
+    {
+      "branch": "reconcile/tir-v12.4-pending-source-promotion",
+      "absent_paths": [
+        "diagnostics/GREMLIN_TIR_V12_4_PENDING_RECONCILIATION_V0_1.json",
+        "diagnostics/GREMLIN_TIR_V12_4_PENDING_RECONCILIATION_V0_1.md"
+      ],
+      "disposition": "exact same blobs also exist in candidate/mat-phys-chem-qmb-v0.1-20260923"
+    },
+    {
+      "branch": "consolidate/all-retained-branch-payloads-20260922",
+      "absent_paths": [
+        "Formal.lean"
+      ],
+      "absent_blob_sha": "4375e6f64bf431211a278f8ca5d021fb6ae54088",
+      "disposition": "real consolidation loss; restored byte-exact on fix/restore-formal-lean-smoke-root-20260928"
+    }
+  ],
+  "independent_candidate_overlays": [
+    {
+      "branch": "candidate/mat-phys-chem-qmb-v0.1-20260923",
+      "absent_path_count": 20,
+      "status": "NON_CANONICAL_CANDIDATE_OVERLAY",
+      "canon_allowed": false,
+      "note": "diagnostics, validators and workflows retained as candidate research overlay; includes the two TIR v12.4 diagnostics"
+    },
+    {
+      "branch": "candidate/gremlin-diff-crossrepo-graph-v0.1-20260928",
+      "tip": "93b1b51468a8c51a585c772de30104f4e5848d9c",
+      "latest_graph": "candidate/FPDG_GREMLIN_DIFF_CROSS_REPO_GRAPH_V0_17.json",
+      "absent_path_count": 64,
+      "graph_counts": {
+        "sources": 42,
+        "candidate_laws": 28,
+        "edges": 122
+      },
+      "status": "NON_FEDERATED_CANDIDATE_ONLY",
+      "canon_allowed": false
+    },
+    {
+      "branch": "candidate/gremlin-diff-crossrepo-graph-v0.2-20260928",
+      "tip": "1483d9b8d5927d278425ed85f30b6b9f44595fc4",
+      "graph": "candidate/FPDG_GREMLIN_DIFF_CROSS_REPO_GRAPH_V0_2.json",
+      "absent_path_count": 7,
+      "graph_counts": {
+        "sources": 21,
+        "candidate_laws": 8,
+        "edges": 47
+      },
+      "validation": "PASS",
+      "status": "NON_FEDERATED_CANDIDATE_ONLY",
+      "canon_allowed": false,
+      "unique_vs_v017": {
+        "candidate_law_ids": [
+          "XR.TYPED_SIDECAR_NO_FLATTEN",
+          "XR.CURVATURE_PHYSICALIZATION_GATE",
+          "XR.LEGACY_TOPOLOGY_PRUNE"
+        ],
+        "edge_count": 26
+      }
+    }
+  ],
+  "minimal_live_frontier_after_content_equivalence": {
+    "candidate_overlays": [
+      "candidate/mat-phys-chem-qmb-v0.1-20260923",
+      "candidate/gremlin-diff-crossrepo-graph-v0.1-20260928",
+      "candidate/gremlin-diff-crossrepo-graph-v0.2-20260928"
+    ],
+    "infrastructure_restore": "fix/restore-formal-lean-smoke-root-20260928",
+    "source_branches_to_delete": [],
+    "canonical_merge_performed": false
+  },
+  "formal_lean_finding": {
+    "main_lakefile_declares_default_target_Formal": true,
+    "main_lean_workflow_axiom_audit_root_Formal": true,
+    "Formal_lean_absent_on_frozen_main": true,
+    "historical_add_commit": "dba9ff6c31e070e0b6ae3afdf004c4fc9cf262ae",
+    "historical_blob": "4375e6f64bf431211a278f8ca5d021fb6ae54088",
+    "restore_branch": "fix/restore-formal-lean-smoke-root-20260928",
+    "restore_exact_blob_match": true,
+    "local_lean_build": "OPEN_ENVIRONMENT_MISSING_LEAN_LAKE"
+  },
+  "noema_tether": {
+    "status": "ACTIVE",
+    "failures": []
+  },
+  "main_modified": false,
+  "promotion_policy": "candidate overlays remain non-federated; infrastructure restore requires Lean build PASS and explicit user authorization before main"
+}
