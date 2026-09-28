@@ -1,0 +1,225 @@
+{
+  "schema": "FPDG_COMMON_CLOCK_VS_JOINT_HIT_V0_1",
+  "status": "NON_FEDERATED_CANDIDATE_ONLY",
+  "date": "2026-09-28",
+  "authority": {
+    "canon_allowed": false,
+    "main_mutation": false,
+    "candidate_only": true
+  },
+  "exact_typing": {
+    "COMMON_CLOCK_STATE": "A full vector of channel phases/signatures evaluated at one tick of the LCM common clock.",
+    "ALL_TARGET_JOINT_HIT": "A common-clock tick at which every channel simultaneously equals its declared target.",
+    "distinction": "ALL_TARGET_JOINT_HIT implies one particular COMMON_CLOCK_STATE condition; COMMON_CLOCK_STATE exists at every tick and does not require any all-target hit."
+  },
+  "source_pins": {
+    "biontology_phase": {
+      "repo": "AdrianLipa90/BIONTOLOGY",
+      "branch": "integration/relational-phase-v0.2-reconciled-20260928",
+      "path": "src/biontology/phase.py",
+      "blob": "94901bf3d4a98ef76743d7e46ccb9f677eeec3c0",
+      "api": [
+        "merge_many_congruences",
+        "joint_hit_density",
+        "PhaseRefinementTower",
+        "trace_finite_orbit"
+      ]
+    },
+    "biontology_word_graph": {
+      "repo": "AdrianLipa90/BIONTOLOGY",
+      "branch": "integration/relational-phase-v0.2-reconciled-20260928",
+      "path": "src/biontology/word_graph.py",
+      "blob": "a24336a709cf716ed503c8bc36d2907f54822179",
+      "api": [
+        "build_phase_word_graph",
+        "PhaseWordGraph.time_shift_offset_to"
+      ]
+    },
+    "tir_pretime": {
+      "repo": "AdrianLipa90/The-Fundamental-Theory-of-Informational-Relations",
+      "branch": "formalize/pretemporal-stella-halfstep-hilbert-v0.1-20260928",
+      "path": "TIR/foundations/TIR_STELLA_PRESPACETIME_HALFSTEP_SUCCESSOR_V0_1.md",
+      "relation": "H^2=S on doubled carrier"
+    }
+  },
+  "executed_controls": {
+    "arpl_multih": [
+      {
+        "h": 6,
+        "common_clock": 90,
+        "joint_hit_density": "0",
+        "word_period": 90,
+        "distinct_words": 34,
+        "tower_moduli": [
+          2,
+          6,
+          30,
+          30,
+          90
+        ],
+        "tower_branching": [
+          2,
+          3,
+          5,
+          1,
+          3
+        ]
+      },
+      {
+        "h": 12,
+        "common_clock": 90,
+        "joint_hit_density": "0",
+        "word_period": 90,
+        "distinct_words": 34,
+        "tower_moduli": [
+          2,
+          6,
+          30,
+          30,
+          90
+        ],
+        "tower_branching": [
+          2,
+          3,
+          5,
+          1,
+          3
+        ]
+      },
+      {
+        "h": 18,
+        "common_clock": 180,
+        "joint_hit_density": "0",
+        "word_period": 180,
+        "distinct_words": 55,
+        "tower_moduli": [
+          2,
+          6,
+          30,
+          30,
+          60,
+          180
+        ],
+        "tower_branching": [
+          2,
+          3,
+          5,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "h": 30,
+        "common_clock": 180,
+        "joint_hit_density": "0",
+        "word_period": 180,
+        "distinct_words": 52,
+        "tower_moduli": [
+          3,
+          15,
+          30,
+          60,
+          180
+        ],
+        "tower_branching": [
+          3,
+          5,
+          2,
+          2,
+          3
+        ]
+      },
+      {
+        "h": 42,
+        "common_clock": 180,
+        "joint_hit_density": "0",
+        "word_period": 180,
+        "distinct_words": 26,
+        "tower_moduli": [
+          2,
+          10,
+          30,
+          60,
+          180
+        ],
+        "tower_branching": [
+          2,
+          5,
+          3,
+          2,
+          3
+        ]
+      }
+    ],
+    "pretime_orbit": [
+      {
+        "L": 1,
+        "H_period": 2,
+        "S_period": 1,
+        "preperiod": 0
+      },
+      {
+        "L": 2,
+        "H_period": 4,
+        "S_period": 2,
+        "preperiod": 0
+      },
+      {
+        "L": 3,
+        "H_period": 6,
+        "S_period": 3,
+        "preperiod": 0
+      },
+      {
+        "L": 5,
+        "H_period": 10,
+        "S_period": 5,
+        "preperiod": 0
+      },
+      {
+        "L": 30,
+        "H_period": 60,
+        "S_period": 30,
+        "preperiod": 0
+      },
+      {
+        "L": 90,
+        "H_period": 180,
+        "S_period": 90,
+        "preperiod": 0
+      },
+      {
+        "L": 180,
+        "H_period": 360,
+        "S_period": 180,
+        "preperiod": 0
+      }
+    ]
+  },
+  "contract": {
+    "phase_ordering_input": "COMMON_CLOCK_STATE / per-channel target-relative phase distances",
+    "all_target_hit_requirement": false,
+    "all_target_hit_only_when_claim_requires": "simultaneous target coincidence / common residue witness",
+    "incompatible_all_target_crt_action": "joint_hit=false; do not invalidate the existence of common-clock phase states or target-relative ordering",
+    "pretime_composition": "For finite common clock L, doubled carrier half-step H has period 2L and H^2=S with S period L."
+  },
+  "gremlin_live": {
+    "source_event": "gremlin:whisper:sha256:4c37453f01607034937f2ed02ef104de8b6c742b9c8fdc9bfe1bed743c7455e2",
+    "audit_event": "gremlin:whisper:sha256:4fc6a54ccd899fd8e23b4e9cf7fcf473f6f0434c5c3a58672451f60ec5a7d272",
+    "route_species": [
+      "OWL",
+      "SPIDER",
+      "RAVEN",
+      "HOUND"
+    ],
+    "phase_attention_terms": [
+      "period",
+      "joint_hit_density",
+      "nontrivial",
+      "multi-h"
+    ],
+    "authority": "CANDIDATE_ONLY",
+    "query_execution_authority": false
+  }
+}
