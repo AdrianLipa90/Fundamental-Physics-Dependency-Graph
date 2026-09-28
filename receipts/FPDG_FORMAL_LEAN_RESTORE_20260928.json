@@ -1,0 +1,30 @@
+{
+  "schema": "FPDG_FORMAL_LEAN_RESTORE_RECEIPT_V1",
+  "date": "2026-09-28",
+  "authority": "CANDIDATE_ONLY",
+  "base_main": "3b2e917e83b414d230939fbca2e13e0c9846e63c",
+  "branch": "fix/restore-formal-lean-smoke-root-20260928",
+  "finding": "main declared Lean library/target Formal and workflow axiom-audit-root Formal while Formal.lean was absent",
+  "historical_source_commit": "dba9ff6c31e070e0b6ae3afdf004c4fc9cf262ae",
+  "restored_path": "Formal.lean",
+  "restored_blob_sha": "4375e6f64bf431211a278f8ca5d021fb6ae54088",
+  "exact_historical_blob_match": true,
+  "current_contract": {
+    "lean_toolchain_blob": "12359f928f18e4a89ebd1444a0310b025931b17d",
+    "lean_toolchain": "leanprover/lean4:v4.34.0",
+    "lakefile_blob": "f71435aca5f24ba4ac761610034173dd3ea3b505",
+    "workflow_blob": "2c8d892b2664be9c75ea7700e53c6b60f1b12d5f",
+    "default_target_declares_Formal": true,
+    "lean_lib_declares_Formal": true,
+    "workflow_axiom_audit_root_Formal": true
+  },
+  "validation": {
+    "structural_contract": "PASS",
+    "exact_blob_restore": "PASS",
+    "local_lean_build": "NOT_EXECUTED",
+    "local_lean_build_blocker": "Lean/Lake executable not installed in current container",
+    "github_actions_used": false
+  },
+  "main_modified": false,
+  "promotion_gate": "LOCAL_OR_EXTERNAL_LEAN_BUILD_PASS_PLUS_EXPLICIT_USER_AUTHORIZATION"
+}
