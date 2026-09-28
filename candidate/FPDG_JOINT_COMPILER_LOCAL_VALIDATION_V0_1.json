@@ -1,0 +1,13 @@
+{
+  "schema": "FPDG_JOINT_COMPILER_LOCAL_VALIDATION_V0_1",
+  "status": "PASS",
+  "date": "2026-09-28",
+  "example": "JD.TIR.PHYSICAL_REALIZATION_BUNDLE",
+  "compiled_joint_node": "FPDG.JOINT.75ef4ecf7afaac7eae71",
+  "compiled_edge_count": 3,
+  "satisfaction": "ALL_MEMBERS_PLUS_WITNESS_REQUIRED",
+  "promotion_gate": "SAME_PHYSICAL_REALIZATION_ID_AND_RECEIPT",
+  "canon_allowed": false,
+  "main_mutation": false,
+  "execution": "local Python 3 candidate prototype"
+}
