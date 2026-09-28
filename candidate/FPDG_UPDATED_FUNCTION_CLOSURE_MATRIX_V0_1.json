@@ -1,0 +1,251 @@
+{
+  "schema": "FPDG_UPDATED_FUNCTION_CLOSURE_MATRIX_V0_1",
+  "date": "2026-09-28",
+  "status": "NON_FEDERATED_CANDIDATE_ONLY",
+  "authority": {
+    "canon_allowed": false,
+    "main_mutation": false,
+    "candidate_only": true
+  },
+  "source_graph": {
+    "path": "candidate/FPDG_GREMLIN_DIFF_CROSS_REPO_GRAPH_V0_13.json",
+    "branch": "candidate/gremlin-diff-crossrepo-graph-v0.1-20260928",
+    "head_before_matrix": "3bcaadb132dffd84973c14e9ed13e37d0635fdcf",
+    "graph_metrics": {
+      "source_count": 39,
+      "candidate_law_count": 24,
+      "edge_count": 106,
+      "source_repositories": 22
+    }
+  },
+  "class_definitions": {
+    "EXACT_CLOSED": "Exact theorem/compiler/lift validated on its stated finite/operator domain; do not reopen without a counterexample to assumptions or implementation.",
+    "DOMAIN_CLOSED": "Exact statement or typed crosswalk is closed on a stated subtype/domain, while adjacent domains/implementations remain separate.",
+    "EXECUTABLE_EMPIRICAL_GATE": "Executable validation gate; outcome remains data/metric/source dependent.",
+    "PHYSICAL_BINDING_OPEN": "Mathematics/representation exists, but physical carrier, inverse identification, measurement or thermodynamic binding remains unproved.",
+    "PROVENANCE_HYGIENE": "Source identity, authority, temporal topology or evidence-class rule; not a mathematical research gap.",
+    "GENERALIZATION_OPEN": "Exact closures exist in subdomains, but no theorem covers the broader non-nested/non-cyclic/non-modular class.",
+    "RETIRED_SUPERSEDED": "Historical candidate rule replaced by a stricter later rule."
+  },
+  "laws": [
+    {
+      "id": "XR.JOINT_SUPPORT_FIREWALL",
+      "primary_class": "GENERALIZATION_OPEN",
+      "status": "EXACTLY_SOLVED_IN_CRT_AND_NESTED_PROJECTOR_SUBDOMAINS",
+      "remaining": "Only claims outside finite modular CRT and admitted nested-projector chains need a new joint witness theorem."
+    },
+    {
+      "id": "XR.IDENTIFIABILITY_RANK_GATE",
+      "primary_class": "GENERALIZATION_OPEN",
+      "status": "SOLVED_FOR_DISCRETE_CYCLIC_ARPL_SUBGROUP_CHAIN",
+      "remaining": "Physical/non-cyclic/continuous inverse problems with nontrivial kernels remain open."
+    },
+    {
+      "id": "XR.ONE_WAY_ADAPTER_GATE",
+      "primary_class": "PHYSICAL_BINDING_OPEN",
+      "status": "BOUNDARY_CONFIRMED",
+      "remaining": "Inverse/source identity or physical identification must be independently derived."
+    },
+    {
+      "id": "XR.REPRESENTATION_PHYSICAL_SPLIT",
+      "primary_class": "PHYSICAL_BINDING_OPEN",
+      "status": "BOUNDARY_CONFIRMED_BY_V014_FAIL_CLOSED_CONTROLS",
+      "remaining": "Physical observables, carriers, thermodynamic meaning and empirical calibration."
+    },
+    {
+      "id": "XR.FROZEN_SOURCE_NULL_GATE",
+      "primary_class": "EXECUTABLE_EMPIRICAL_GATE",
+      "status": "ACTIVE",
+      "remaining": "External attribution must beat a frozen preregistered typed null."
+    },
+    {
+      "id": "XR.EXECUTABLE_NOT_AUTHORITY_FIREWALL",
+      "primary_class": "PROVENANCE_HYGIENE",
+      "status": "ACTIVE_INVARIANT",
+      "remaining": "None as theorem; enforce in every executable adapter/runtime."
+    },
+    {
+      "id": "XR.SEMANTIC_COMPRESSION_NON_IDENTITY",
+      "primary_class": "PROVENANCE_HYGIENE",
+      "status": "ACTIVE_INVARIANT",
+      "remaining": "Preserve source lineage through semantic/behavioral compression."
+    },
+    {
+      "id": "XR.RETYPE_AFTER_FAILED_PROMOTION",
+      "primary_class": "PROVENANCE_HYGIENE",
+      "status": "ACTIVE_RESEARCH_HYGIENE",
+      "remaining": "None; apply whenever a stronger promotion fails."
+    },
+    {
+      "id": "XR.MULTICONTRAST_JOINT_GATE",
+      "primary_class": "EXECUTABLE_EMPIRICAL_GATE",
+      "status": "SIMPLIFIED_WHEN_CONTRASTS_COMPILE_TO_ONE_EXACT_CHAIN",
+      "remaining": "Generic statistical composite claims still require preregistered ALL_OF evidence."
+    },
+    {
+      "id": "XR.ACTIVE_TOPOLOGY_PRUNE",
+      "primary_class": "RETIRED_SUPERSEDED",
+      "status": "SUPERSEDED_BY_XR.TEMPORAL_TOPOLOGY_AUTHORITY",
+      "remaining": "Do not use as active pruning authority."
+    },
+    {
+      "id": "XR.PHASE_DOMAIN_GATE",
+      "primary_class": "DOMAIN_CLOSED",
+      "status": "MATHEMATICAL_DOMAIN_CLOSED__IMPLEMENTATION_GUARDS_REMAIN",
+      "remaining": "Patch phase APIs that return atan2/arg without magnitude/coherence degeneracy status."
+    },
+    {
+      "id": "XR.TEMPORAL_TOPOLOGY_AUTHORITY",
+      "primary_class": "PROVENANCE_HYGIENE",
+      "status": "ACTIVE_INVARIANT",
+      "remaining": "Resolve current state from tombstones, later substantive commits, provider metadata and successor declarations."
+    },
+    {
+      "id": "XR.TYPED_ZERO_FIREWALL",
+      "primary_class": "DOMAIN_CLOSED",
+      "status": "RELATIONAL_PROJECTOR_ZERO_SUBTYPE_CLOSED",
+      "remaining": "Other zero kinds remain typed separately; no cross-map zero transport without proof."
+    },
+    {
+      "id": "XR.NESTED_PROJECTOR_CHAIN_CLOSURE",
+      "primary_class": "EXACT_CLOSED",
+      "status": "CLOSED",
+      "remaining": null
+    },
+    {
+      "id": "XR.ARPL_CYCLIC_SUBGROUP_IDENTIFIABILITY_CLOSURE",
+      "primary_class": "EXACT_CLOSED",
+      "status": "CLOSED",
+      "remaining": null
+    },
+    {
+      "id": "XR.PHASE_WORD_BEHAVIOR_FACTOR_PERIOD",
+      "primary_class": "EXACT_CLOSED",
+      "status": "CLOSED_ON_DECLARED_FINITE_FACTOR_MAP",
+      "remaining": null
+    },
+    {
+      "id": "XR.GENERATOR_COMMUTING_CLOSURE",
+      "primary_class": "EXACT_CLOSED",
+      "status": "CLOSED_ON_DECLARED_INVARIANT_DOMAINS",
+      "remaining": "Quotient reflection requires its stated distinction-reflecting/image-coverage hypotheses; this is a domain condition, not a reopened generator theorem."
+    },
+    {
+      "id": "XR.FINITE_RELATIONAL_NULLITY_PROJECTOR_EQUIVALENCE",
+      "primary_class": "EXACT_CLOSED",
+      "status": "CLOSED",
+      "remaining": null
+    },
+    {
+      "id": "XR.BINARY_RELATIONAL_LN2_CROSSWALK",
+      "primary_class": "DOMAIN_CLOSED",
+      "status": "EXACT_TYPED_SCALAR_COINCIDENCE",
+      "remaining": "No mechanism/functional/physical identity follows; physical origin of 24pi remains separate."
+    },
+    {
+      "id": "XR.FINITE_PHASE_CLOCK_TWO_SECTOR_LIFT",
+      "primary_class": "EXACT_CLOSED",
+      "status": "CLOSED",
+      "remaining": null
+    },
+    {
+      "id": "XR.FINITE_MODULAR_JOINT_COMPILER",
+      "primary_class": "EXACT_CLOSED",
+      "status": "CLOSED",
+      "remaining": null
+    },
+    {
+      "id": "XR.TIME_ORIGIN_GAUGE_QUOTIENT",
+      "primary_class": "EXACT_CLOSED",
+      "status": "CLOSED",
+      "remaining": null
+    },
+    {
+      "id": "XR.MATCHED_PHASE_ORDER_NULL_GATE",
+      "primary_class": "EXECUTABLE_EMPIRICAL_GATE",
+      "status": "ACTIVE",
+      "remaining": "Phase-order utility must beat the matched same-multiset null under a preregistered metric."
+    },
+    {
+      "id": "XR.COMMON_CLOCK_NOT_JOINT_HIT",
+      "primary_class": "EXACT_CLOSED",
+      "status": "CLOSED",
+      "remaining": null
+    }
+  ],
+  "counts": {
+    "EXACT_CLOSED": 9,
+    "DOMAIN_CLOSED": 3,
+    "EXECUTABLE_EMPIRICAL_GATE": 3,
+    "PHYSICAL_BINDING_OPEN": 2,
+    "PROVENANCE_HYGIENE": 4,
+    "GENERALIZATION_OPEN": 2,
+    "RETIRED_SUPERSEDED": 1
+  },
+  "minimal_unresolved_frontier": [
+    {
+      "id": "F1_PHYSICAL_BINDING",
+      "class": "PHYSICAL_BINDING_OPEN",
+      "items": [
+        "physical carrier/observable binding",
+        "thermodynamic interpretation",
+        "physical origin of 24pi normalization",
+        "empirical calibration/source attribution"
+      ],
+      "note": "Updated algebra and PhaseNav intentionally fail closed here."
+    },
+    {
+      "id": "F2_EMPIRICAL_PHASE_UTILITY",
+      "class": "EXECUTABLE_EMPIRICAL_GATE",
+      "items": [
+        "phase-order advantage under matched permutation null",
+        "external receiver/tracer attribution under frozen-source null",
+        "multicontrast statistical ALL_OF where not compiled to one exact chain"
+      ]
+    },
+    {
+      "id": "F3_GENERAL_NONEXACT_DOMAINS",
+      "class": "GENERALIZATION_OPEN",
+      "items": [
+        "non-modular/non-nested synchronization",
+        "non-cyclic or continuous inverse identifiability"
+      ],
+      "note": "Do not generalize finite CRT/cyclic-projector theorems silently."
+    },
+    {
+      "id": "F4_PHASE_API_DOMAIN_GUARDS",
+      "class": "DOMAIN_CLOSED",
+      "items": [
+        "atan2/arg APIs must expose UNDEFINED/DEGENERATE at zero/near-zero carrier magnitude"
+      ],
+      "note": "Mathematics is closed; remaining work is implementation conformance."
+    },
+    {
+      "id": "F5_PROVENANCE",
+      "class": "PROVENANCE_HYGIENE",
+      "items": [
+        "temporal repository authority",
+        "source lineage through compression",
+        "candidate/canon/physical authority separation"
+      ]
+    }
+  ],
+  "gremlin_live_review": {
+    "tether_status": "ACTIVE",
+    "source_event": "gremlin:whisper:sha256:260be8ad75fe37a00a725c653601ac4165f8ae854aed2c811434daf0640ad158",
+    "audit_event": "gremlin:whisper:sha256:d37b15479ff34d972d229f1f1339eda4b4f9797c43a5ee706d6d8015cd185028",
+    "route_species": [
+      "OWL",
+      "SPIDER",
+      "HOUND"
+    ],
+    "phase_attention_terms": [
+      "representation_physical_split",
+      "executable_not_authority",
+      "identifiability_rank",
+      "frozen_source_null"
+    ],
+    "query_execution_authority": false
+  },
+  "conclusion": "After the updated algebra/PhaseNav/BIONTOLOGY functions, 12/24 laws are exact/domain-closed, 1 is retired, and the remaining frontier is predominantly empirical, physical-binding, generalization and provenance rather than unresolved finite algebra."
+}
