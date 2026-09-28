@@ -1,0 +1,87 @@
+{
+  "schema": "FPDG_FINITE_GROUP_PROJECTOR_IDENTIFIABILITY_AND_JOINT_INVARIANTS_V0_1",
+  "status": "NON_FEDERATED_CANDIDATE_ONLY__EXACT_FINITE_GROUP_THEOREMS",
+  "date": "2026-09-28",
+  "authority": {
+    "canon_allowed": false,
+    "main_mutation": false,
+    "candidate_only": true
+  },
+  "source": {
+    "repo": "AdrianLipa90/Orbital-System-base",
+    "branch": "formalism/fractal-orbital-moire-hilbert-v0.11-20260928",
+    "spec_path": "docs/specs/FRACTAL_ORBITAL_MOIRE_HILBERT_ALGEBRA_V0_10.md",
+    "spec_blob": "d84a48990f91e210a59c86804756b905a17de24a",
+    "theorem_scope": "finite group left regular representation"
+  },
+  "theorem_A_subgroup_identifiability": {
+    "statement": "For finite G in its left regular representation, H -> Pi_H is injective over subgroups H<=G.",
+    "witness": "Pi_H delta_e = (1/|H|) sum_{h in H} delta_h, hence the support of Pi_H delta_e is exactly H.",
+    "consequence": "The full exact upstream averaging projector identifies H even when subgroup order alone is ambiguous.",
+    "boundary": "A compressed invariant receipt need not reconstruct H; physical source identification is not implied."
+  },
+  "theorem_B_joint_invariant_compiler": {
+    "statement": "For finite subgroups H_1,...,H_m<=G and K=<H_1 union ... union H_m>, intersection_i Fix(H_i)=Fix(K). The orthogonal projector onto the common invariant subspace is Pi_K.",
+    "consequence": "Non-nested finite-group JOINT_INVARIANT_SUBSPACE is exactly compiled by subgroup generation followed by one averaging projector.",
+    "noncommuting_note": "The individual Pi_Hi need not commute; direct projector multiplication is not the compiler in general.",
+    "boundary": "This does not decide modular all-target coincidence, arbitrary dynamical synchronization, or physical joint observability."
+  },
+  "s3_control": {
+    "group": "S3",
+    "H": "<(12)>",
+    "K": "<(23)>",
+    "orders": {
+      "G": 6,
+      "H": 2,
+      "K": 2,
+      "generated_HK": 6
+    },
+    "projector_ranks": {
+      "Pi_H": 3,
+      "Pi_K": 3,
+      "Pi_generated": 1
+    },
+    "common_fixed_dimension": 1,
+    "idempotency_residuals": {
+      "Pi_H": 0,
+      "Pi_K": 0,
+      "Pi_generated": 1.6653345369377348e-16
+    },
+    "projector_absorption_residuals": {
+      "Pi_H_Pi_generated": 0,
+      "Pi_K_Pi_generated": 0
+    },
+    "individual_projector_commutator_norm": 0.8660254037844386,
+    "distinct_same_order_projector_distance": 1.7320508075688772,
+    "support_recovers_H": true,
+    "support_recovers_K": true,
+    "nonzero_coefficients_H": [
+      0.5
+    ],
+    "nonzero_coefficients_K": [
+      0.5
+    ]
+  },
+  "phasenav_binding": {
+    "repo": "AdrianLipa90/noema-phasenav-core",
+    "branch": "formalism/fractal-moire-hilbert-36d-bridge-v0.14-20260928",
+    "contract": "Full projectors remain UPSTREAM_WITNESS_ONLY; 36D carries typed invariants/source pin and explicitly does not claim exact reconstruction."
+  },
+  "gremlin_live_review": {
+    "source_event": "gremlin:whisper:sha256:6a9797f624a0c069e468cd961d1365dd172b76c0f78aa5a5785e97157d90093e",
+    "audit_event": "gremlin:whisper:sha256:953ee22c64427df1474bec8a637861111bd531ffcdb465b48827c51d3a01fc44",
+    "route_species": [
+      "OWL",
+      "MOLE",
+      "SPIDER",
+      "HOUND"
+    ],
+    "phase_attention_terms": [
+      "joint_invariant_subspace",
+      "non-nested",
+      "orthogonal",
+      "generated"
+    ],
+    "query_execution_authority": false
+  }
+}
