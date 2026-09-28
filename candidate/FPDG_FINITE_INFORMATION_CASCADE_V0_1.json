@@ -1,0 +1,135 @@
+{
+  "schema": "FPDG_FINITE_INFORMATION_CASCADE_V0_1",
+  "status": "NON_FEDERATED_CANDIDATE_ONLY__EXACT_FINITE_DATA_PROCESSING",
+  "date": "2026-09-28",
+  "authority": {
+    "canon_allowed": false,
+    "main_mutation": false,
+    "candidate_only": true
+  },
+  "setup": {
+    "clock": "R uniform on Z_L",
+    "word": "W=f(R), deterministic phase-selected word",
+    "behavior": "B=g(W), deterministic finite-domain behavioral quotient",
+    "collision": "C2(X)=sum_x p_x^2",
+    "effective_count": "N_eff(X)=1/C2(X)",
+    "renyi2": "H2(X)=-ln C2(X)=ln N_eff(X)"
+  },
+  "theorem": {
+    "collision_monotonicity": "C2(B) >= C2(W) >= 1/L",
+    "effective_count_monotonicity": "N_eff(B) <= N_eff(W) <= L",
+    "information_monotonicity": "H2(B) <= H2(W) <= ln L",
+    "proof_kernel": "A deterministic quotient merges probability atoms. For each fibre, (sum_i p_i)^2 >= sum_i p_i^2; summing fibres increases collision probability. Uniform R has C2(R)=1/L.",
+    "refinement_crosswalk": "The independently typed cyclic projector refinement chain has total Umegaki information ln L. Thus the common scalar ln L is an exact upper information budget for the finite clock-to-word-to-behavior cascade, without identifying the Umegaki and Renyi-2 functionals.",
+    "equality_conditions": "W->B equality holds when the behavioral quotient is injective on positive-mass word classes. R->W equality holds when tick->word is injective."
+  },
+  "controls": [
+    {
+      "name": "canonical_identity_235",
+      "L": 30,
+      "N_eff_word": "50/13",
+      "N_eff_behavior": "1",
+      "clock_to_word_ratio": "39/5",
+      "word_to_behavior_ratio": "50/13",
+      "H2_behavior": 0
+    },
+    {
+      "name": "add_bridge",
+      "L": 6,
+      "N_eff_word": "2",
+      "N_eff_behavior": "2",
+      "clock_to_word_ratio": "3",
+      "word_to_behavior_ratio": "1",
+      "word_to_behavior_information_loss": 0
+    },
+    {
+      "name": "phase_braid_235",
+      "L": 30,
+      "N_eff_word": "50/13",
+      "N_eff_behavior": "50/13",
+      "clock_to_word_ratio": "39/5",
+      "word_to_behavior_ratio": "1",
+      "word_to_behavior_information_loss": 0
+    },
+    {
+      "name": "h6_neutral_identity",
+      "L": 90,
+      "N_eff_word": "27",
+      "N_eff_behavior": "1",
+      "clock_to_word_ratio": "10/3",
+      "word_to_behavior_ratio": "27"
+    },
+    {
+      "name": "h12_neutral_identity",
+      "L": 90,
+      "N_eff_word": "27",
+      "N_eff_behavior": "1",
+      "clock_to_word_ratio": "10/3",
+      "word_to_behavior_ratio": "27"
+    },
+    {
+      "name": "h18_neutral_identity",
+      "L": 180,
+      "N_eff_word": "16200/427",
+      "N_eff_behavior": "1",
+      "clock_to_word_ratio": "427/90",
+      "word_to_behavior_ratio": "16200/427"
+    },
+    {
+      "name": "h30_neutral_identity",
+      "L": 180,
+      "N_eff_word": "5400/139",
+      "N_eff_behavior": "1",
+      "clock_to_word_ratio": "139/30",
+      "word_to_behavior_ratio": "5400/139"
+    },
+    {
+      "name": "h42_neutral_identity",
+      "L": 180,
+      "N_eff_word": "16200/773",
+      "N_eff_behavior": "1",
+      "clock_to_word_ratio": "773/90",
+      "word_to_behavior_ratio": "16200/773"
+    }
+  ],
+  "sources": [
+    {
+      "repo": "AdrianLipa90/BIONTOLOGY",
+      "branch": "integration/relational-phase-v0.2-reconciled-20260928",
+      "path": "src/biontology/word_graph.py",
+      "blob": "a24336a709cf716ed503c8bc36d2907f54822179",
+      "surface": "node/class collision probabilities and effective counts"
+    },
+    {
+      "repo": "AdrianLipa90/Fundamental-Physics-Dependency-Graph",
+      "branch": "candidate/gremlin-diff-crossrepo-graph-v0.1-20260928",
+      "path": "candidate/FPDG_PHASE_REFINEMENT_INFORMATION_CHAIN_V0_1.json",
+      "blob": "883499285f6adc8d773e3fabcc53341a61f8d828",
+      "surface": "ln L refinement-information scalar"
+    }
+  ],
+  "epistemic_boundary": {
+    "renyi2_equals_umegaki_as_functionals": false,
+    "physical_entropy_claim": false,
+    "physical_clock_information_claim": false,
+    "semantic_identity_claim": false,
+    "statement": "Only the finite deterministic data-processing inequalities and the common scalar upper budget ln L are asserted."
+  },
+  "gremlin_live_review": {
+    "source_event": "gremlin:whisper:sha256:e654211d5023491fdabfe6152981741def7c0d6980deccc13f97b8e5c1281eca",
+    "audit_event": "gremlin:whisper:sha256:d8dc6c5492dbe0cebd94941c6dd553f31a83c1cb57a22991f1a26fc5bd4f9a90",
+    "route_species": [
+      "OWL",
+      "SPIDER",
+      "MOLE",
+      "HOUND"
+    ],
+    "phase_attention_terms": [
+      "deterministically",
+      "phase-selected",
+      "finite-domain",
+      "collision"
+    ],
+    "query_execution_authority": false
+  }
+}
