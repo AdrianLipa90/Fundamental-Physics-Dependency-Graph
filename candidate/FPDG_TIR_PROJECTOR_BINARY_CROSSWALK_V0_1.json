@@ -1,0 +1,109 @@
+{
+  "schema": "FPDG_TIR_PROJECTOR_BINARY_CROSSWALK_V0_1",
+  "status": "NON_FEDERATED_CANDIDATE_ONLY",
+  "date": "2026-09-28",
+  "authority": {
+    "canon_allowed": false,
+    "main_mutation": false,
+    "candidate_only": true
+  },
+  "sources": {
+    "tir": {
+      "repo": "AdrianLipa90/The-Fundamental-Theory-of-Informational-Relations",
+      "branch": "feat/zero-axiom-relational-foundation-20260928",
+      "canonical_spine": {
+        "path": "TIR/foundations/TIR_CANONICAL_DERIVATION_SPINE_V0_1.md",
+        "blob": "41a36c1f1333c30fcc4441c863b329ade207d9a2"
+      },
+      "bloch_selection": {
+        "path": "TIR/foundations/TIR_LAGRANGIAN_BLOCH_SELECTION_V0_1.md",
+        "blob": "2734c37939b20f6e8d8c1838c277e08f94c451f4"
+      }
+    },
+    "algebra": {
+      "repo": "AdrianLipa90/Orbital-System-base",
+      "branch": "formalism/fractal-orbital-moire-hilbert-v0.11-20260928",
+      "projector_spec": {
+        "path": "docs/specs/FRACTAL_ORBITAL_MOIRE_HILBERT_ALGEBRA_V0_10.md",
+        "blob": "d84a48990f91e210a59c86804756b905a17de24a"
+      },
+      "information_spec": {
+        "path": "docs/specs/FRACTAL_ORBITAL_MOIRE_HILBERT_ALGEBRA_V0_11.md",
+        "blob": "778b72b29e8ead6ceb3c75594dacbc4eb1fbfd58"
+      }
+    },
+    "phasenav": {
+      "repo": "AdrianLipa90/noema-phasenav-core",
+      "branch": "formalism/fractal-moire-hilbert-36d-bridge-v0.14-20260928",
+      "spec": {
+        "path": "docs/fractal_moire_hilbert_36d_bridge_v0_14.md",
+        "blob": "508ff58a6579aabd2b13790b91d46563c15e76f8"
+      }
+    }
+  },
+  "finite_projector_zero_equivalence": {
+    "hypotheses": [
+      "finite group G",
+      "nested subgroups H<=K<=G",
+      "Pi_H and Pi_K are subgroup averaging projectors",
+      "Delta=Pi_H-Pi_K",
+      "m=[K:H]"
+    ],
+    "exact_equivalence": "Delta=0 iff rank(Delta)=0 iff epsilon=0 iff D(rho_K||rho_H)=0 iff m=1 iff H=K",
+    "formulas": {
+      "epsilon": "1-1/m",
+      "survival": "1/m",
+      "umegaki": "ln(m)"
+    },
+    "tir_crosswalk": "This is an exact finite operator realization of one typed class of TIR relational nullity 0_R. It is not a universal definition of every TIR zero."
+  },
+  "binary_scalar_crosswalk": {
+    "tir_branch": {
+      "object": "exchange-invariant dyad",
+      "balanced_weights": [
+        "1/2",
+        "1/2"
+      ],
+      "information_measure": "binary Shannon entropy",
+      "value": "ln(2)"
+    },
+    "projector_branch": {
+      "object": "nested subgroup enlargement with [K:H]=2",
+      "survival": "1/2",
+      "normalized_defect": "1/2",
+      "information_measure": "Umegaki relative entropy between normalized projector states",
+      "value": "ln(2)"
+    },
+    "normalized_value": "ln(2)/(24*pi)=kappa under the project's declared canonical normalization",
+    "strongest_safe_statement": "The two independently typed binary constructions share the exact scalars 1/2 and ln(2). Equality of scalar values is not identity of the underlying probability weight, survival ratio, Shannon entropy or Umegaki relative entropy.",
+    "forbidden_promotions": [
+      "Shannon entropy = Umegaki relative entropy as general functionals",
+      "balanced relational share = projector survival as an untyped object identity",
+      "24*pi physically derived by this crosswalk",
+      "physical thermodynamic entropy derived"
+    ]
+  },
+  "local_independent_replay": {
+    "status": "PASS",
+    "binary_survival": 0.5,
+    "binary_defect": 0.5,
+    "ln2": 0.6931471805599453,
+    "kappa": 0.009193150006360484
+  },
+  "gremlin_live_review": {
+    "tether_status": "ACTIVE",
+    "source_event": "gremlin:whisper:sha256:3aa923379a2e96d35b320cb3e4266f0b2e927933ad91365198065b07a8d1f771",
+    "audit_event": "gremlin:whisper:sha256:b390eb90a6dba8a30f687eecf2923e84a67e350efa9a7d984fa9c22048da32f6",
+    "route_species": [
+      "OWL",
+      "MOLE"
+    ],
+    "phase_attention_terms": [
+      "enlargement",
+      "projector",
+      "subgroup",
+      "algebra"
+    ],
+    "query_execution_authority": false
+  }
+}
