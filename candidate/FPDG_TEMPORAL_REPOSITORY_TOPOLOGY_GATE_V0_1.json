@@ -1,0 +1,100 @@
+{
+  "schema": "FPDG_TEMPORAL_REPOSITORY_TOPOLOGY_GATE_V0_1",
+  "status": "NON_FEDERATED_CANDIDATE_ONLY",
+  "date": "2026-09-28",
+  "authority": {
+    "canon_allowed": false,
+    "main_mutation": false,
+    "candidate_only": true
+  },
+  "problem": "Repository topology is temporal. A historical TO BE ARCHIVED marker cannot be treated as a timeless exclusion when later substantive commits exist or when current provider metadata and successor declarations disagree.",
+  "states": {
+    "ACTIVE": "Current source is active and no authoritative tombstone/successor removes dependency authority.",
+    "HISTORICAL_ONLY": "Current source explicitly delegates active authority to a successor and has no later substantive reactivation.",
+    "ARCHIVE_PENDING": "A current tombstone exists but archival has not been completed or current authority is not fully resolved.",
+    "REACTIVATED_AMBIGUOUS": "A tombstone remains current while later substantive commits add research/formalism; active dependency eligibility requires explicit resolution.",
+    "ARCHIVED": "Repository provider metadata is archived and no explicit restoration/reactivation evidence supersedes it."
+  },
+  "decision_order": [
+    "Read current provider archived flag and current default branch.",
+    "Read current repository tombstone/successor declaration, not only the historical tombstone commit.",
+    "Compare tombstone time with later substantive commits; licensing/housekeeping alone does not count as substantive reactivation.",
+    "Resolve any explicit canonical successor/source-of-truth pointer.",
+    "If tombstone and later substantive activity coexist, classify REACTIVATED_AMBIGUOUS and do not auto-prune.",
+    "Only HISTORICAL_ONLY or ARCHIVED repositories are excluded from active dependency authority; ARCHIVE_PENDING remains a non-authoritative candidate/tombstone signal."
+  ],
+  "evidence": [
+    {
+      "id": "IDM.TOMBSTONE",
+      "repo": "AdrianLipa90/Informational-Dynamics-of-Metatime",
+      "commit": "a24a905b41677bf324ac4fe175c2a31d695bae6a",
+      "created_at": "2026-09-02T10:28:33Z",
+      "fact": "README was marked for archival."
+    },
+    {
+      "id": "IDM.WSEM_AFTER_TOMBSTONE",
+      "repo": "AdrianLipa90/Informational-Dynamics-of-Metatime",
+      "commit": "19e59794d3bb28e14fb1aeac8fdc5a71ffae5036",
+      "created_at": "2026-09-19T21:25:11Z",
+      "fact": "Later substantive typed W_sem semantic U(1) holonomy crosswalk merged after the tombstone."
+    },
+    {
+      "id": "IDM.CURRENT_STATE",
+      "repo": "AdrianLipa90/Informational-Dynamics-of-Metatime",
+      "current_readme_starts_with": "TO BE ARCHIVED",
+      "github_archived": false,
+      "current_pushed_at": "2026-09-24T05:15:16Z",
+      "classification": "REACTIVATED_AMBIGUOUS"
+    },
+    {
+      "id": "METATIME.CURRENT_STATE",
+      "repo": "AdrianLipa90/Metatime",
+      "tombstone_commit": "d05c074d2e102abc0588682be11600f76c1f88c0",
+      "current_readme_starts_with": "TO BE ARCHIVED",
+      "explicit_successor": "AdrianLipa90/Informational-Dynamics-of-Time",
+      "later_substantive_reactivation": false,
+      "github_archived": false,
+      "classification": "HISTORICAL_ONLY"
+    },
+    {
+      "id": "NOEMA.SPLIT_TOMBSTONES",
+      "repos": [
+        "AdrianLipa90/noema-system-index",
+        "AdrianLipa90/noema-memory-lanes",
+        "AdrianLipa90/noema-orbital-memory"
+      ],
+      "current_readme_starts_with": "TO BE ARCHIVED",
+      "github_archived": false,
+      "classification": "ARCHIVE_PENDING",
+      "note": "Do not infer active dependency authority from their historical contents, but do not encode provider-level ARCHIVED either."
+    }
+  ],
+  "gremlin_live_review": {
+    "tether_status": "ACTIVE",
+    "source_event": "gremlin:whisper:sha256:83a5b1fba497f344b37fe1b59c68a0357c07d10ea88269276fa97b72decada1f",
+    "audit_event": "gremlin:whisper:sha256:17c4ca5888540f9229bd95c38c6ff781d089aac3f8d0c662b4d2855f75c75aa5",
+    "route_species": [
+      "OWL",
+      "SPIDER",
+      "HOUND",
+      "RAVEN"
+    ],
+    "phase_attention_terms": [
+      "archived",
+      "informational-dynamics-of-time",
+      "pushed_at",
+      "markers"
+    ],
+    "query_execution_authority": false
+  },
+  "correction_to_prior_candidate": {
+    "prior_rule": "XR.ACTIVE_TOPOLOGY_PRUNE",
+    "correction": "Historical archive markers are necessary topology signals but are not sufficient for permanent exclusion. Exclusion requires a current temporal classification of HISTORICAL_ONLY or ARCHIVED.",
+    "affected_prior_edges": [
+      "XR.ACTIVE_TOPOLOGY_PRUNE -> NOEMA.ARCHIVE_SYSTEM_INDEX",
+      "XR.ACTIVE_TOPOLOGY_PRUNE -> NOEMA.ARCHIVE_MEMORY_LANES",
+      "XR.ACTIVE_TOPOLOGY_PRUNE -> NOEMA.ARCHIVE_ORBITAL_MEMORY"
+    ],
+    "replacement_edge_type": "ARCHIVE_TOMBSTONE_REQUIRES_CURRENT_RESOLUTION"
+  }
+}
