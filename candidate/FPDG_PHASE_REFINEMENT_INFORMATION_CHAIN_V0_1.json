@@ -1,0 +1,199 @@
+{
+  "schema": "FPDG_PHASE_REFINEMENT_INFORMATION_CHAIN_V0_1",
+  "status": "NON_FEDERATED_CANDIDATE_ONLY__EXACT_FINITE_CYCLIC_THEOREM",
+  "date": "2026-09-28",
+  "authority": {
+    "canon_allowed": false,
+    "main_mutation": false,
+    "candidate_only": true
+  },
+  "sources": [
+    {
+      "repo": "AdrianLipa90/BIONTOLOGY",
+      "branch": "integration/relational-phase-v0.2-reconciled-20260928",
+      "path": "src/biontology/phase.py",
+      "blob": "94901bf3d4a98ef76743d7e46ccb9f677eeec3c0",
+      "surface": "PhaseRefinementTower.moduli / branching"
+    },
+    {
+      "repo": "AdrianLipa90/Orbital-System-base",
+      "branch": "formalism/fractal-orbital-moire-hilbert-v0.11-20260928",
+      "path": "docs/specs/FRACTAL_ORBITAL_MOIRE_HILBERT_ALGEBRA_V0_11.md",
+      "blob": "778b72b29e8ead6ceb3c75594dacbc4eb1fbfd58",
+      "surface": "D(rho_K||rho_H)=ln[K:H] for H<=K"
+    },
+    {
+      "repo": "AdrianLipa90/noema-phasenav-core",
+      "branch": "formalism/fractal-moire-hilbert-36d-bridge-v0.14-20260928",
+      "path": "src/ciel_geometry/phasenav/fractal_moire_36d_bridge_v0_14.py",
+      "blob": "15552337173a0b9589d715dbab19d3a25a41ca52",
+      "surface": "typed ln enlargement / 24pi information receipt"
+    }
+  ],
+  "theorem": {
+    "setup": "Let L_0=1 and L_i=lcm(p_1,...,p_i), with final L=L_n. Then L_{i-1}|L_i and b_i=L_i/L_{i-1}. In G=C_L, let H_i be the unique subgroup of order L_i.",
+    "nested_chain": "H_0 <= H_1 <= ... <= H_n=G",
+    "step_index": "[H_i:H_{i-1}]=b_i",
+    "step_information": "D(rho_{H_i}||rho_{H_{i-1}})=ln(b_i)",
+    "chain_information": "sum_i D_i = sum_i ln(b_i) = ln(product_i b_i) = ln(L)",
+    "zero_refinement": "b_i=1 iff L_i=L_{i-1}, hence H_i=H_{i-1} and D_i=0",
+    "binary_refinement": "b_i=2 gives D_i=ln2; under the separately declared 24pi normalization I_i=ln2/(24pi)=kappa",
+    "scope": "Exact finite cyclic/projector statement. No physical thermodynamic interpretation or physical derivation of 24pi follows."
+  },
+  "controls": [
+    {
+      "h": 6,
+      "moduli": [
+        2,
+        6,
+        30,
+        30,
+        90
+      ],
+      "branching": [
+        2,
+        3,
+        5,
+        1,
+        3
+      ],
+      "product": 90,
+      "total_information": "ln90",
+      "sum_log_residual": 0,
+      "binary_steps": [
+        0
+      ],
+      "zero_information_steps": [
+        3
+      ]
+    },
+    {
+      "h": 12,
+      "moduli": [
+        2,
+        6,
+        30,
+        30,
+        90
+      ],
+      "branching": [
+        2,
+        3,
+        5,
+        1,
+        3
+      ],
+      "product": 90,
+      "total_information": "ln90",
+      "sum_log_residual": 0,
+      "binary_steps": [
+        0
+      ],
+      "zero_information_steps": [
+        3
+      ]
+    },
+    {
+      "h": 18,
+      "moduli": [
+        2,
+        6,
+        30,
+        30,
+        60,
+        180
+      ],
+      "branching": [
+        2,
+        3,
+        5,
+        1,
+        2,
+        3
+      ],
+      "product": 180,
+      "total_information": "ln180",
+      "sum_log_residual": 0,
+      "binary_steps": [
+        0,
+        4
+      ],
+      "zero_information_steps": [
+        3
+      ]
+    },
+    {
+      "h": 30,
+      "moduli": [
+        3,
+        15,
+        30,
+        60,
+        180
+      ],
+      "branching": [
+        3,
+        5,
+        2,
+        2,
+        3
+      ],
+      "product": 180,
+      "total_information": "ln180",
+      "sum_log_residual": 0,
+      "binary_steps": [
+        2,
+        3
+      ],
+      "zero_information_steps": []
+    },
+    {
+      "h": 42,
+      "moduli": [
+        2,
+        10,
+        30,
+        60,
+        180
+      ],
+      "branching": [
+        2,
+        5,
+        3,
+        2,
+        3
+      ],
+      "product": 180,
+      "total_information": "ln180",
+      "sum_log_residual": 0,
+      "binary_steps": [
+        0,
+        3
+      ],
+      "zero_information_steps": []
+    }
+  ],
+  "numerical_checks": {
+    "kappa": 0.009193150006360484,
+    "binary_step_kappa_residual_max": 0,
+    "total_information_24pi_L90": 0.059680579333814474,
+    "total_information_24pi_L180": 0.06887372934017495
+  },
+  "gremlin_live_review": {
+    "source_event": "gremlin:whisper:sha256:9bbd3fb79c3c137df71c174ac7b07b3178dd3d9dae14b87beb8972d7c1d58b5e",
+    "audit_event": "gremlin:whisper:sha256:80a984ed102f47eef2e887f6e501f4117d4a058b87f938ef20f257eff03e3678",
+    "route_species": [
+      "OWL",
+      "HOUND",
+      "MOLE",
+      "SPIDER"
+    ],
+    "phase_attention_terms": [
+      "information",
+      "phaserefinementtower",
+      "noema-phasenav-core",
+      "orbital-system-base"
+    ],
+    "query_execution_authority": false
+  }
+}
