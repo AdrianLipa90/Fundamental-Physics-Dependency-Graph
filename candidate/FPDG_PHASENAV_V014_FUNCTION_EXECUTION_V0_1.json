@@ -1,0 +1,93 @@
+{
+  "schema": "FPDG_PHASENAV_V014_FUNCTION_EXECUTION_V0_1",
+  "status": "PASS_TARGETED_LAYER_REPLAY_CANDIDATE_ONLY",
+  "date": "2026-09-28",
+  "authority": {
+    "canon_allowed": false,
+    "main_mutation": false,
+    "candidate_only": true
+  },
+  "source_pins": {
+    "repo": "AdrianLipa90/noema-phasenav-core",
+    "branch": "formalism/fractal-moire-hilbert-36d-bridge-v0.14-20260928",
+    "v13_code_blob": "f110e417acebfa2cc846fa3ec21154d5a17cc346",
+    "v14_code_blob": "15552337173a0b9589d715dbab19d3a25a41ca52",
+    "v14_test_blob": "8c4a10851edda76c2cfef3bc880da0fc21b284c7",
+    "v13_test_blob": "6a754d24864176bbd78b26b17aa490647cfdfef3"
+  },
+  "execution_scope": "Targeted source-exact replay of the v0.13 relational-zero operator layer and v0.14 information layer. Lower v0.2-v0.12 inherited transport stack was not reconstructed in this local replay; repository tests remain the source for inherited-stack coverage.",
+  "positive_controls": {
+    "q31_activity": {
+      "enlargement": [
+        3,
+        1,
+        3
+      ],
+      "defect_ranks": [
+        4,
+        0,
+        4
+      ],
+      "normalized_total_defect": "2/3",
+      "information_nats": [
+        "ln3",
+        0,
+        "ln3"
+      ],
+      "information_additivity_residual": 0,
+      "survival_multiplication_residual": 0,
+      "defect_composition_residual": 0
+    },
+    "q61_zero": {
+      "enlargement": [
+        1,
+        1,
+        1
+      ],
+      "defect_ranks": [
+        0,
+        0,
+        0
+      ],
+      "relational_zero": true,
+      "total_information_nats": 0,
+      "total_normalized_defect": 0
+    },
+    "binary_activity": {
+      "enlargement": [
+        2,
+        1,
+        2
+      ],
+      "information_nats": [
+        "ln2",
+        0,
+        "ln2"
+      ],
+      "information_24pi": 0.009193150006360484,
+      "kappa": 0.009193150006360484,
+      "binary_kappa_steps": [
+        "ACTIVITY",
+        "TOTAL"
+      ],
+      "kappa_residual": 0
+    },
+    "pure_depth": {
+      "defect_ranks": [
+        0,
+        4,
+        4
+      ],
+      "normalized_total_defect": 0.8,
+      "activity_depth_orthogonal": true
+    }
+  },
+  "negative_controls": {
+    "invalid_subgroup_chain": "FAIL_CLOSED",
+    "false_relational_zero_declaration": "FAIL_CLOSED",
+    "physical_quantum_observable_promotion": "FAIL_CLOSED",
+    "physical_thermodynamic_entropy_promotion": "FAIL_CLOSED",
+    "operator_storage_embedded_in_36d": "FAIL_CLOSED"
+  },
+  "conclusion": "The updated PhaseNav v0.13/v0.14 layer is an executable typed receipt boundary: exact algebraic invariants pass through; physical/thermodynamic and full-operator-in-36D promotions are rejected."
+}
