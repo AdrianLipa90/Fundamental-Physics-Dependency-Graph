@@ -1,0 +1,571 @@
+{
+  "schema": "FPDG_GREMLIN_DIFF_CROSS_REPO_GRAPH_V0_2",
+  "status": "NON_FEDERATED_CANDIDATE_ONLY",
+  "date": "2026-09-28",
+  "authority": {
+    "canon_allowed": false,
+    "candidate_edges_propagate_invalidation": false,
+    "main_mutation": false
+  },
+  "gremlin_live": {
+    "tether_status": "ACTIVE",
+    "route_species": [
+      "OWL",
+      "SPIDER",
+      "HOUND"
+    ],
+    "broad_source_event": "gremlin:whisper:sha256:3492bcc0518bf355c2ff81808a23130075a32dedc997d59d13ab963a4f4f004d",
+    "broad_audit_event": "gremlin:whisper:sha256:28cc1178d837d9a01675ff56358c00e13a7f5b8acb0516e342163edcfbf96dde",
+    "joint_audit_event": "gremlin:whisper:sha256:0969e079b10a5ae0905a63e4671d83a97a7f974303d0f0171bc6a50360f47bb6",
+    "binding_audit_event": "gremlin:whisper:sha256:8f6df76fca5302abbf2c8d9498a0d58285e114415c2b4199edbed4c08c9f4418",
+    "phase_attention": [
+      "non-injective/two-parameter/logarithmic/rescaling",
+      "synchronized/generosity/diagonal",
+      "physical-binding/phase-scrambled/structural"
+    ],
+    "second_pass_source_event": "gremlin:whisper:sha256:582bb1dc4f994e77ebd289363640f570de2f0051ad3ba2132400d064a3c76772",
+    "second_pass_audit_event": "gremlin:whisper:sha256:51b8811c1229590b126af9b87ccaeffe64d44934ac88a4f4d242203a00e7e5fc",
+    "second_pass_route_species": [
+      "OWL",
+      "SPIDER",
+      "HOUND"
+    ],
+    "second_pass_phase_attention": [
+      "noema-phasenav-core",
+      "flatten_into_t36",
+      "observation",
+      "selection"
+    ]
+  },
+  "sources": [
+    {
+      "id": "BIO.PHASE_ADAPTER",
+      "repo": "AdrianLipa90/BIONTOLOGY",
+      "commit": "5522d3df2d378bb74b4ee1d870b70b1472ba2958",
+      "path": "src/biontology/adapters.py",
+      "fact": "typed one-way domain state -> PhaseObservation adapter boundary"
+    },
+    {
+      "id": "MEM.BH_SPLIT",
+      "repo": "AdrianLipa90/Memory-Ontology",
+      "commit": "28267953f2aa7c8bbd7c41ba03410b062fe2ad8b",
+      "path": "formalism/behavioral-historical-signature-core-v0.4.md",
+      "fact": "behavioral equivalence and historical/provenance identity are distinct signatures"
+    },
+    {
+      "id": "PRIME.TORUS_NOGO",
+      "repo": "AdrianLipa90/On-Primes",
+      "commit": "bc1e9a7a1d4c1ee94b0ccec3ed6211573dec1ceb",
+      "path": "proofs/ARPL_TORUS_GENEROUS_PRIME_OBSTRUCTION_V0_1.md",
+      "fact": "pairwise generous source support does not imply synchronized diagonal torus support; rank-two support survives"
+    },
+    {
+      "id": "PRIME.Q911_NOGO",
+      "repo": "AdrianLipa90/On-Primes",
+      "commit": "6e75281d81217c3e48b2392fdb111060c122c3b0",
+      "path": "tests/test_cyclotomic_two_target.py",
+      "fact": "same generated subgroup can coexist with false joint activity/exposure"
+    },
+    {
+      "id": "OES.UN_GAUGE",
+      "repo": "AdrianLipa90/Orbital-Eclipse-Spectroscopy",
+      "commit": "e85d6fe499048e2156a06557159467f397e60966",
+      "path": "oes/invariant_contract.py",
+      "fact": "orbital representation invariance upgraded from U(1)^n to full U(n) basis change"
+    },
+    {
+      "id": "RFC.SCALE_NOGO",
+      "repo": "AdrianLipa90/Relational-Field-Closure",
+      "commit": "f36e627ad9990f6ad5bc44d34e2e9aa40c3a6ca5",
+      "path": "formalism/RF_CHEMISTRY_CARRIER_SCALE_IDENTIFIABILITY_NOGO_V0_1.md",
+      "fact": "source-density forward map is non-injective with 2D logarithmic nullspace"
+    },
+    {
+      "id": "TIR.BERRY_METRIC_FIREWALL",
+      "repo": "AdrianLipa90/The-Fundamental-Theory-of-Informational-Relations",
+      "commit": "3b1b3fc4bcfe7f200057020dc399695aa7421f49",
+      "path": "TIR/integration/TIR_IDT_RFC_BERRY_EULER_METRIC_RESPONSE_SOURCE_FIREWALL_V0_1.md",
+      "fact": "fixed internal Berry map has zero direct metric-response derivative; nonzero response needs extra metric-dependent physicalization"
+    },
+    {
+      "id": "TEL.SPECTRAL_CROSSWALK",
+      "repo": "AdrianLipa90/PhaseNav-Telescope-Spectral-Modulation",
+      "commit": "d71bb0091136a241f579955b6ed87e9d8b74e647",
+      "path": "docs/INFORMATIONAL_PHASE_EB_ORBITAL_SPECTRAL_CROSSWALK.md",
+      "fact": "freeze source phase before receiver evaluation; orbital and spectral angular frequencies require explicit adapter"
+    },
+    {
+      "id": "RC.H3_BERRY_CONTROL",
+      "repo": "AdrianLipa90/Resonant-Chemistry",
+      "commit": "2c4f04b9c7bad63a07d150ef76bcb15632784795",
+      "path": "DEPENDENCY_EXPORT.json",
+      "fact": "preregistered standard-QM H3+ Berry control PASS, explicitly no-new-physics"
+    },
+    {
+      "id": "GREMLIN.RESIDUAL_NULL",
+      "repo": "AdrianLipa90/GREMLIN",
+      "commit": "fa0c11901e8b462d3e6a660684b0cdfba99e43f0",
+      "path": "gremlin_mcp/recursive_residual_v03.py",
+      "fact": "cross-fit residual attribution uses phase-scrambled null controls"
+    },
+    {
+      "id": "CIR.C3_MORPH",
+      "repo": "AdrianLipa90/Cosmic-Informational-Relations-",
+      "commit": "bae904d8c879460065dcbdf593e697100c41cd1b",
+      "path": "COSMOLOGY/CIR_C3_CHARGED_SQO_COROLLARY_V0_1.md",
+      "fact": "exact conditional representation-level morphology statistic"
+    },
+    {
+      "id": "CIR.PSZ2_FAIL",
+      "repo": "AdrianLipa90/Cosmic-Informational-Relations-",
+      "commit": "63e6a4024ee371ac08516bfcaa9ab39d8e9188e5",
+      "path": "validation/CIR_CONDITIONAL_LOCUS_PSZ2_MASS_TRACER_AUDIT_V0_1.json",
+      "fact": "frozen mass-tracer test fails with representation mathematics explicitly unaffected"
+    },
+    {
+      "id": "PNCS.REL_PACKET",
+      "repo": "AdrianLipa90/PhaseNav-Natural-Coding-System",
+      "commit": "b4401f68a2c01cebf52037f95a4f7f17629d7bf2",
+      "path": "spec/PNCS_RELATIONAL_OBSERVATION_PACKET_V0_1.md",
+      "fact": "typed observation/evidence packets carry Jacobian/Fisher/cycle-rank identifiability and forbid physical-source selection or flattening into T36"
+    },
+    {
+      "id": "NOEMA.REL_SIDECAR",
+      "repo": "AdrianLipa90/noema-phasenav-core",
+      "commit": "3ab1723a1b4d85cf01ea7aeed61e20590f24fb13",
+      "path": "docs/RELATIONAL_OBSERVATION_SIDECAR_V0_1.md",
+      "fact": "runtime preserves exact T36 while carrying immutable relational observation/evidence as sidecars; underdetermined/inconsistent routes may be refused"
+    },
+    {
+      "id": "NOEMA.CURVATURE_CORRECTION",
+      "repo": "AdrianLipa90/noema-phasenav-core",
+      "commit": "c49ec4f05894db59d164ed68c031d390feb3a724",
+      "path": "docs/moire_bivector_decoder_v0_1.md",
+      "fact": "20D complement retyped as algebraic-curvature candidate; old small-defect promotion intuition deprecated; physical curvature requires separate differential binding and universal phase-only decoder is falsified by zero overlaps"
+    },
+    {
+      "id": "DICT.T36_PROJECTION",
+      "repo": "AdrianLipa90/The-Consciousness-Dictionary",
+      "commit": "5fe9daa5e2b4841e598628aa5a1a7beadb0e70b1",
+      "path": "src/consciousness_dictionary/query.py",
+      "fact": "external 36D projection may rank an exact source vector with coherence 1 while semantic_equivalence and authority_grant remain false"
+    },
+    {
+      "id": "DICT.SEMANTIC_HOLONOMY",
+      "repo": "AdrianLipa90/The-Consciousness-Dictionary",
+      "commit": "618c677703098ca46a318f6b192dc6711874d4b0",
+      "path": "docs/W_SEMANTIC_HOLONOMY.md",
+      "fact": "executable U(1) semantic holonomy is a model/software binding with CHYBA status and no physical gauge-field or signalling claim"
+    },
+    {
+      "id": "DNA.NULL_PREREG",
+      "repo": "AdrianLipa90/Origins-DNA",
+      "commit": "8f273dbd75da9a4a455cc8d165d7d4cafe375c32",
+      "path": "docs/CAUSAL_THREE_QUARTER_PROTOCOL_AMENDMENT_001.md",
+      "fact": "matched projections and across-budget inference are frozen before execution; promotion requires all preregistered contrasts including sequence-shuffle null"
+    },
+    {
+      "id": "NOEMA.SYSTEM_INDEX_ARCHIVE",
+      "repo": "AdrianLipa90/noema-system-index",
+      "commit": "f47880614d1ddcfc93f45f6dac6e10a98506a6b0",
+      "path": "README.md",
+      "fact": "repository explicitly marked TO BE ARCHIVED"
+    },
+    {
+      "id": "NOEMA.MEMORY_LANES_ARCHIVE",
+      "repo": "AdrianLipa90/noema-memory-lanes",
+      "commit": "4b03bac1f3f32bbcca61ebfbf44fd5728a10a046",
+      "path": "README.md",
+      "fact": "empty split-repository scaffold explicitly marked TO BE ARCHIVED"
+    },
+    {
+      "id": "NOEMA.ORBITAL_MEMORY_ARCHIVE",
+      "repo": "AdrianLipa90/noema-orbital-memory",
+      "commit": "16c8f7c22e9e3cc43eb710c21fa39a0158a5431a",
+      "path": "README.md",
+      "fact": "empty split-repository scaffold explicitly marked TO BE ARCHIVED"
+    }
+  ],
+  "candidate_laws": [
+    {
+      "id": "XR.JOINT_SUPPORT_FIREWALL",
+      "status": "CANDIDATE_REUSABLE_FIREWALL",
+      "statement": "Pairwise/local support, common subgroup membership, or per-channel closure is insufficient to establish synchronized joint support. A joint witness must constrain the common exponent/state/adapter.",
+      "exact_source_scope": [
+        "PRIME.TORUS_NOGO",
+        "PRIME.Q911_NOGO"
+      ],
+      "transfer_scope": "Outside On-Primes this is a validation/design firewall only, not a transferred theorem."
+    },
+    {
+      "id": "XR.IDENTIFIABILITY_RANK_GATE",
+      "status": "CANDIDATE_REUSABLE_FIREWALL",
+      "statement": "Latent coordinates cannot be separately inferred when the observable map is non-injective or quotient-invariant; independent observables with linearly independent sensitivity are required.",
+      "exact_source_scope": [
+        "RFC.SCALE_NOGO",
+        "OES.UN_GAUGE",
+        "PNCS.REL_PACKET",
+        "NOEMA.REL_SIDECAR"
+      ],
+      "transfer_scope": "RFC gives the exact rank/nullspace witness; OES supplies an independent gauge-quotient control."
+    },
+    {
+      "id": "XR.ONE_WAY_ADAPTER_GATE",
+      "status": "CANDIDATE_REUSABLE_FIREWALL",
+      "statement": "A domain-to-representation/readout map is one-way unless an inverse or physical identification is independently witnessed; representation equality does not grant source identity.",
+      "exact_source_scope": [
+        "BIO.PHASE_ADAPTER",
+        "MEM.BH_SPLIT",
+        "TEL.SPECTRAL_CROSSWALK",
+        "PNCS.REL_PACKET",
+        "DICT.T36_PROJECTION"
+      ],
+      "transfer_scope": "Typed architecture rule; no physical equivalence is promoted."
+    },
+    {
+      "id": "XR.REPRESENTATION_PHYSICAL_SPLIT",
+      "status": "CANDIDATE_REUSABLE_FIREWALL",
+      "statement": "Exact representation mathematics or a positive standard control can remain valid while a proposed physical binding fails or stays open.",
+      "exact_source_scope": [
+        "TIR.BERRY_METRIC_FIREWALL",
+        "RC.H3_BERRY_CONTROL",
+        "CIR.C3_MORPH",
+        "CIR.PSZ2_FAIL",
+        "NOEMA.CURVATURE_CORRECTION",
+        "DICT.SEMANTIC_HOLONOMY"
+      ],
+      "transfer_scope": "Evidence-class separation; not a claim that the domains share one physical mechanism."
+    },
+    {
+      "id": "XR.FROZEN_SOURCE_NULL_GATE",
+      "status": "CANDIDATE_VALIDATION_PATTERN",
+      "statement": "Freeze the upstream source model before downstream receiver/tracer evaluation, and require improvement over a typed null before attribution.",
+      "exact_source_scope": [
+        "TEL.SPECTRAL_CROSSWALK",
+        "GREMLIN.RESIDUAL_NULL",
+        "CIR.PSZ2_FAIL",
+        "RC.H3_BERRY_CONTROL",
+        "DNA.NULL_PREREG"
+      ],
+      "transfer_scope": "Methodological validation pattern."
+    },
+    {
+      "id": "XR.TYPED_SIDECAR_NO_FLATTEN",
+      "status": "CANDIDATE_REUSABLE_FIREWALL",
+      "statement": "Cross-domain observations and diagnostics must remain typed sidecars unless a separate source-owned binding admits them; no silent coordinate injection into canonical T36 and no semantic or physical identity from representation similarity.",
+      "exact_source_scope": [
+        "BIO.PHASE_ADAPTER",
+        "PNCS.REL_PACKET",
+        "NOEMA.REL_SIDECAR",
+        "DICT.T36_PROJECTION"
+      ],
+      "transfer_scope": "Exact software/interface behavior in the named sources; reusable elsewhere as an architecture firewall only."
+    },
+    {
+      "id": "XR.CURVATURE_PHYSICALIZATION_GATE",
+      "status": "CANDIDATE_REUSABLE_FIREWALL",
+      "statement": "An algebraic curvature carrier or internal holonomy is not a physical spacetime curvature/source until the required differential or metric-response adapter is independently derived and validated.",
+      "exact_source_scope": [
+        "NOEMA.CURVATURE_CORRECTION",
+        "TIR.BERRY_METRIC_FIREWALL"
+      ],
+      "transfer_scope": "Combines two source-local no-promotion results; no new gravity theorem is asserted."
+    },
+    {
+      "id": "XR.LEGACY_TOPOLOGY_PRUNE",
+      "status": "CANDIDATE_GRAPH_HYGIENE_RULE",
+      "statement": "Repositories explicitly marked TO BE ARCHIVED or empty split scaffolds are excluded from active dependency topology unless newer evidence explicitly reactivates them.",
+      "exact_source_scope": [
+        "NOEMA.SYSTEM_INDEX_ARCHIVE",
+        "NOEMA.MEMORY_LANES_ARCHIVE",
+        "NOEMA.ORBITAL_MEMORY_ARCHIVE"
+      ],
+      "transfer_scope": "Repository-topology hygiene rule; preserves historical provenance without treating legacy scaffolds as active runtime authority."
+    }
+  ],
+  "edges": [
+    {
+      "from": "PRIME.TORUS_NOGO",
+      "to": "XR.JOINT_SUPPORT_FIREWALL",
+      "type": "EVIDENCE_FOR_CANDIDATE_LAW",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "PRIME.Q911_NOGO",
+      "to": "XR.JOINT_SUPPORT_FIREWALL",
+      "type": "EVIDENCE_FOR_CANDIDATE_LAW",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "RFC.SCALE_NOGO",
+      "to": "XR.IDENTIFIABILITY_RANK_GATE",
+      "type": "EVIDENCE_FOR_CANDIDATE_LAW",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "OES.UN_GAUGE",
+      "to": "XR.IDENTIFIABILITY_RANK_GATE",
+      "type": "EVIDENCE_FOR_CANDIDATE_LAW",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "BIO.PHASE_ADAPTER",
+      "to": "XR.ONE_WAY_ADAPTER_GATE",
+      "type": "EVIDENCE_FOR_CANDIDATE_LAW",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "MEM.BH_SPLIT",
+      "to": "XR.ONE_WAY_ADAPTER_GATE",
+      "type": "EVIDENCE_FOR_CANDIDATE_LAW",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "TEL.SPECTRAL_CROSSWALK",
+      "to": "XR.ONE_WAY_ADAPTER_GATE",
+      "type": "EVIDENCE_FOR_CANDIDATE_LAW",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "TIR.BERRY_METRIC_FIREWALL",
+      "to": "XR.REPRESENTATION_PHYSICAL_SPLIT",
+      "type": "EVIDENCE_FOR_CANDIDATE_LAW",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "RC.H3_BERRY_CONTROL",
+      "to": "XR.REPRESENTATION_PHYSICAL_SPLIT",
+      "type": "EVIDENCE_FOR_CANDIDATE_LAW",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "CIR.C3_MORPH",
+      "to": "XR.REPRESENTATION_PHYSICAL_SPLIT",
+      "type": "EVIDENCE_FOR_CANDIDATE_LAW",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "CIR.PSZ2_FAIL",
+      "to": "XR.REPRESENTATION_PHYSICAL_SPLIT",
+      "type": "EVIDENCE_FOR_CANDIDATE_LAW",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "TEL.SPECTRAL_CROSSWALK",
+      "to": "XR.FROZEN_SOURCE_NULL_GATE",
+      "type": "EVIDENCE_FOR_CANDIDATE_LAW",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "GREMLIN.RESIDUAL_NULL",
+      "to": "XR.FROZEN_SOURCE_NULL_GATE",
+      "type": "EVIDENCE_FOR_CANDIDATE_LAW",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "CIR.PSZ2_FAIL",
+      "to": "XR.FROZEN_SOURCE_NULL_GATE",
+      "type": "EVIDENCE_FOR_CANDIDATE_LAW",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "RC.H3_BERRY_CONTROL",
+      "to": "XR.FROZEN_SOURCE_NULL_GATE",
+      "type": "EVIDENCE_FOR_CANDIDATE_LAW",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "XR.JOINT_SUPPORT_FIREWALL",
+      "to": "BIO.PHASE_ADAPTER",
+      "type": "APPLY_AS_VALIDATION_FIREWALL",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "XR.JOINT_SUPPORT_FIREWALL",
+      "to": "TEL.SPECTRAL_CROSSWALK",
+      "type": "APPLY_AS_VALIDATION_FIREWALL",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "XR.IDENTIFIABILITY_RANK_GATE",
+      "to": "TEL.SPECTRAL_CROSSWALK",
+      "type": "REQUIRE_INDEPENDENT_OBSERVABLES",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "XR.IDENTIFIABILITY_RANK_GATE",
+      "to": "BIO.PHASE_ADAPTER",
+      "type": "PREFER_INVARIANT_OBSERVABLE_ADAPTERS",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "XR.REPRESENTATION_PHYSICAL_SPLIT",
+      "to": "TIR.BERRY_METRIC_FIREWALL",
+      "type": "PRESERVE_OPEN_PHYSICAL_BINDING",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "XR.FROZEN_SOURCE_NULL_GATE",
+      "to": "CIR.PSZ2_FAIL",
+      "type": "NEGATIVE_RESULT_RETAINED",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "PNCS.REL_PACKET",
+      "to": "XR.IDENTIFIABILITY_RANK_GATE",
+      "type": "EVIDENCE_FOR_CANDIDATE_LAW",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "NOEMA.REL_SIDECAR",
+      "to": "XR.IDENTIFIABILITY_RANK_GATE",
+      "type": "EVIDENCE_FOR_CANDIDATE_LAW",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "PNCS.REL_PACKET",
+      "to": "XR.ONE_WAY_ADAPTER_GATE",
+      "type": "EVIDENCE_FOR_CANDIDATE_LAW",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "DICT.T36_PROJECTION",
+      "to": "XR.ONE_WAY_ADAPTER_GATE",
+      "type": "EVIDENCE_FOR_CANDIDATE_LAW",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "NOEMA.CURVATURE_CORRECTION",
+      "to": "XR.REPRESENTATION_PHYSICAL_SPLIT",
+      "type": "EVIDENCE_FOR_CANDIDATE_LAW",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "DICT.SEMANTIC_HOLONOMY",
+      "to": "XR.REPRESENTATION_PHYSICAL_SPLIT",
+      "type": "EVIDENCE_FOR_CANDIDATE_LAW",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "DNA.NULL_PREREG",
+      "to": "XR.FROZEN_SOURCE_NULL_GATE",
+      "type": "EVIDENCE_FOR_CANDIDATE_LAW",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "BIO.PHASE_ADAPTER",
+      "to": "XR.TYPED_SIDECAR_NO_FLATTEN",
+      "type": "EVIDENCE_FOR_CANDIDATE_LAW",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "PNCS.REL_PACKET",
+      "to": "XR.TYPED_SIDECAR_NO_FLATTEN",
+      "type": "EVIDENCE_FOR_CANDIDATE_LAW",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "NOEMA.REL_SIDECAR",
+      "to": "XR.TYPED_SIDECAR_NO_FLATTEN",
+      "type": "EVIDENCE_FOR_CANDIDATE_LAW",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "DICT.T36_PROJECTION",
+      "to": "XR.TYPED_SIDECAR_NO_FLATTEN",
+      "type": "EVIDENCE_FOR_CANDIDATE_LAW",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "NOEMA.CURVATURE_CORRECTION",
+      "to": "XR.CURVATURE_PHYSICALIZATION_GATE",
+      "type": "EVIDENCE_FOR_CANDIDATE_LAW",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "TIR.BERRY_METRIC_FIREWALL",
+      "to": "XR.CURVATURE_PHYSICALIZATION_GATE",
+      "type": "EVIDENCE_FOR_CANDIDATE_LAW",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "NOEMA.SYSTEM_INDEX_ARCHIVE",
+      "to": "XR.LEGACY_TOPOLOGY_PRUNE",
+      "type": "EVIDENCE_FOR_CANDIDATE_LAW",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "NOEMA.MEMORY_LANES_ARCHIVE",
+      "to": "XR.LEGACY_TOPOLOGY_PRUNE",
+      "type": "EVIDENCE_FOR_CANDIDATE_LAW",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "NOEMA.ORBITAL_MEMORY_ARCHIVE",
+      "to": "XR.LEGACY_TOPOLOGY_PRUNE",
+      "type": "EVIDENCE_FOR_CANDIDATE_LAW",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "XR.TYPED_SIDECAR_NO_FLATTEN",
+      "to": "NOEMA.REL_SIDECAR",
+      "type": "PRESERVE_T36_CORE",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "XR.IDENTIFIABILITY_RANK_GATE",
+      "to": "PNCS.REL_PACKET",
+      "type": "REQUIRE_RANK_CERTIFICATE",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "XR.IDENTIFIABILITY_RANK_GATE",
+      "to": "NOEMA.REL_SIDECAR",
+      "type": "FAIL_CLOSED_IF_UNDERDETERMINED",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "XR.CURVATURE_PHYSICALIZATION_GATE",
+      "to": "NOEMA.CURVATURE_CORRECTION",
+      "type": "PRESERVE_ALGEBRAIC_PHYSICAL_BOUNDARY",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "XR.CURVATURE_PHYSICALIZATION_GATE",
+      "to": "TIR.BERRY_METRIC_FIREWALL",
+      "type": "REQUIRE_METRIC_RESPONSE_ADAPTER",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "XR.FROZEN_SOURCE_NULL_GATE",
+      "to": "DNA.NULL_PREREG",
+      "type": "PREREGISTER_BEFORE_EXECUTION",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "XR.ONE_WAY_ADAPTER_GATE",
+      "to": "DICT.T36_PROJECTION",
+      "type": "NO_SEMANTIC_IDENTITY_FROM_COHERENCE",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "XR.LEGACY_TOPOLOGY_PRUNE",
+      "to": "NOEMA.SYSTEM_INDEX_ARCHIVE",
+      "type": "EXCLUDE_FROM_ACTIVE_TOPOLOGY",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "XR.LEGACY_TOPOLOGY_PRUNE",
+      "to": "NOEMA.MEMORY_LANES_ARCHIVE",
+      "type": "EXCLUDE_FROM_ACTIVE_TOPOLOGY",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "XR.LEGACY_TOPOLOGY_PRUNE",
+      "to": "NOEMA.ORBITAL_MEMORY_ARCHIVE",
+      "type": "EXCLUDE_FROM_ACTIVE_TOPOLOGY",
+      "promotion": "CANDIDATE_ONLY"
+    }
+  ],
+  "supersedes": "candidate/FPDG_GREMLIN_DIFF_CROSS_REPO_GRAPH_V0_1.json"
+}
