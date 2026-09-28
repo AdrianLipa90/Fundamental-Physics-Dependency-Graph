@@ -1,0 +1,33 @@
+{
+  "schema": "FPDG_GREMLIN_JOINT_DEPENDENCY_REVIEW_V0_1",
+  "date": "2026-09-28",
+  "status": "PASS_CANDIDATE_STRUCTURAL_SIGNAL",
+  "source_event": "gremlin:whisper:sha256:369b639fe9104d481d99feb8c0ee6cee729ae7304233f5ebf5ae52c5b72a9f35",
+  "audit_event": "gremlin:whisper:sha256:2b2c288b48e96e3eb731be64861d9bf019af7a9af434a552d99fe52f618bdc95",
+  "route_species": [
+    "OWL",
+    "RAVEN",
+    "SPIDER",
+    "HOUND"
+  ],
+  "phase_attention_terms": [
+    "joint-dependency",
+    "candidate-only",
+    "structurally",
+    "justified"
+  ],
+  "query_execution_authority": false,
+  "candidate_interpretation": "Repeated source contracts justify explicit ALL_OF/common-witness dependency semantics as a graph representation candidate. This is an architectural finding, not a transferred theorem across domains.",
+  "prototype": {
+    "compiler": "candidate/joint_dependency_compiler_v0_1.py",
+    "exact_example": "candidate/FPDG_JOINT_DEPENDENCY_EXAMPLE_V0_1.json",
+    "local_validation": "PASS",
+    "compiled_joint_node": "FPDG.JOINT.75ef4ecf7afaac7eae71",
+    "satisfaction": "ALL_MEMBERS_PLUS_WITNESS_REQUIRED"
+  },
+  "authority": {
+    "canon_allowed": false,
+    "main_mutation": false,
+    "canon_graph_semantics_changed": false
+  }
+}
