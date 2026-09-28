@@ -1,0 +1,124 @@
+{
+  "schema": "FPDG_PHASE_DOMAIN_GATE_V0_1",
+  "status": "NON_FEDERATED_CANDIDATE_ONLY",
+  "date": "2026-09-28",
+  "authority": {
+    "canon_allowed": false,
+    "main_mutation": false,
+    "candidate_only": true
+  },
+  "mathematical_domain": {
+    "exact_statement": "For a complex resultant z, arg(z) is undefined at |z|=0. A circular-mean direction is undefined when the resultant phasor magnitude is zero.",
+    "numerical_policy": "Near-zero magnitude requires an explicit tolerance and DEGENERATE/UNDEFINED status; the tolerance is an implementation policy, not part of the exact theorem.",
+    "consequence": "A bare numeric atan2(im,re) result must not be interpreted as a meaningful phase when magnitude/coherence is zero or below the declared numerical guard."
+  },
+  "source_evidence": [
+    {
+      "id": "NOEMA.CURVATURE_RETYPE",
+      "repo": "AdrianLipa90/noema-phasenav-core",
+      "commit": "c49ec4f05894db59d164ed68c031d390feb3a724",
+      "path": "docs/moire_bivector_decoder_v0_1.md",
+      "evidence": "The corrected source states that 12/36 normalized Hilbert-Schmidt overlaps vanish exactly on the canonical tetrahedral witness, so their arguments are undefined and the universal arg(overlap) decoder is falsified."
+    },
+    {
+      "id": "DICT.PHASE_KERNEL",
+      "repo": "AdrianLipa90/The-Consciousness-Dictionary",
+      "commit": "5fe9daa5e2b4841e598628aa5a1a7beadb0e70b1",
+      "path": "src/consciousness_dictionary/phasenav_native.py",
+      "evidence": "relational_phase uses atan2(Im z, Re z) and mean_phase uses atan2(sum sin, sum cos) without an explicit magnitude-domain guard."
+    },
+    {
+      "id": "PNCS.OBS_EVIDENCE_PACKET",
+      "repo": "AdrianLipa90/PhaseNav-Natural-Coding-System",
+      "commit": "b4401f68a2c01cebf52037f95a4f7f17629d7bf2",
+      "path": "spec/PNCS_RELATIONAL_OBSERVATION_PACKET_V0_1.md",
+      "evidence": "The packet already carries both phase and coherence, but the current contract only bounds coherence in [0,1] and does not declare phase undefined/degenerate at zero coherence."
+    },
+    {
+      "id": "NOEMA.RELATIONAL_SIDECAR",
+      "repo": "AdrianLipa90/noema-phasenav-core",
+      "commit": "3ab1723a1b4d85cf01ea7aeed61e20590f24fb13",
+      "path": "src/ciel_geometry/phasenav/relational_observation.py",
+      "evidence": "The runtime sidecar validates phase and coherence independently and preserves the packet; it currently has no phase-domain coupling rule."
+    }
+  ],
+  "numerical_witness": {
+    "surface": "local deterministic Python control",
+    "vector_family": "two antipodal phasors [0, pi + epsilon]",
+    "samples": [
+      {
+        "epsilon": 0,
+        "resultant_magnitude": 6.123233995736766e-17,
+        "mean_phase": 1.5707963267948966
+      },
+      {
+        "epsilon": 1e-15,
+        "resultant_magnitude": 3.8285686989269494e-16,
+        "mean_phase": -1.5707963267948966
+      }
+    ],
+    "interpretation": "The returned direction flips by pi under a 1e-15 perturbation while the resultant remains near zero; the numerical angle is not a stable phase observable in this regime."
+  },
+  "gremlin_live_review": {
+    "tether_status": "ACTIVE",
+    "source_event": "gremlin:whisper:sha256:2480dcfe0261e09023fefd3a80a8ba786a573edc78974a23ae366b49ef7afadb",
+    "audit_event": "gremlin:whisper:sha256:b307fa87511fb5d62f43f468f5fd23760e1643beea71b3ab21694ce7203e97d0",
+    "route_species": [
+      "OWL",
+      "HOUND",
+      "MANTIS",
+      "SPIDER"
+    ],
+    "phase_attention_terms": [
+      "mathematically",
+      "cancellation",
+      "antipodal",
+      "direction"
+    ],
+    "query_execution_authority": false
+  },
+  "proposed_contract": {
+    "status_values": [
+      "DEFINED",
+      "DEGENERATE",
+      "UNDEFINED"
+    ],
+    "required_pairing": "phase must be accompanied by magnitude/coherence/resultant norm or a source-owned proof that the carrier is nonzero",
+    "exact_zero_rule": "magnitude == 0 => phase status UNDEFINED",
+    "near_zero_rule": "magnitude <= declared epsilon => phase status DEGENERATE",
+    "inference_rule": "UNDEFINED or DEGENERATE phase cannot be used as an identifying coordinate without an additional regularization model and provenance."
+  },
+  "test_targets": [
+    "Consciousness Dictionary relational_phase: add zero/near-zero coherence guard or typed phase-status return.",
+    "Consciousness Dictionary mean_phase/project_bloch: do not emit an authoritative direction when circular resultant is zero/near-zero.",
+    "PNCS relational observation packet: bind phase validity to coherence with an explicit phase_status/threshold contract.",
+    "noema-phasenav-core relational sidecar: reject or preserve DEGENERATE/UNDEFINED phase status instead of validating phase independently of coherence.",
+    "PhaseNav Telescope and other phase receivers: include amplitude/coherence domain checks before phase-derived inference."
+  ],
+  "graph_relations": [
+    {
+      "from": "FPDG_PHASE_DOMAIN_GATE_V0_1",
+      "to": "XR.IDENTIFIABILITY_RANK_GATE",
+      "type": "STRENGTHENS_OBSERVABLE_DOMAIN",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "FPDG_PHASE_DOMAIN_GATE_V0_1",
+      "to": "XR.EXECUTABLE_NOT_AUTHORITY_FIREWALL",
+      "type": "NUMERIC_OUTPUT_NOT_SEMANTIC_VALIDITY",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "FPDG_PHASE_DOMAIN_GATE_V0_1",
+      "to": "PNCS.OBS_EVIDENCE_PACKET",
+      "type": "CANDIDATE_CONTRACT_EXTENSION",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "FPDG_PHASE_DOMAIN_GATE_V0_1",
+      "to": "NOEMA.RELATIONAL_SIDECAR",
+      "type": "CANDIDATE_RUNTIME_GUARD",
+      "promotion": "CANDIDATE_ONLY"
+    }
+  ]
+}
