@@ -1,0 +1,120 @@
+{
+  "schema": "FPDG_TYPED_ZERO_FIREWALL_V0_1",
+  "status": "NON_FEDERATED_CANDIDATE_ONLY",
+  "date": "2026-09-28",
+  "authority": {
+    "canon_allowed": false,
+    "main_mutation": false,
+    "candidate_only": true
+  },
+  "principle": "A zero is typed by its operator/section/carrier/domain and by the map under which it is compared. Numeric equality to 0 alone does not authorize identification of zero modes, zero multiplicities, phase values, or latent states across representations.",
+  "source_evidence": [
+    {
+      "id": "INF.CARTAN_SUSY_ZERO_SPLIT",
+      "repo": "AdrianLipa90/Infinities",
+      "commit": "65642816a4bdf0ed5442d141ec797e6d9b221e69",
+      "path": "research/TIR_CARTAN_SUSY_SPECTRAL_DUALITY_V0_1.md",
+      "exact_relation": "H_B=(2I-C_B)^2",
+      "consequence": "H_B zero modes map to C_B eigenvalue 2; affine C_B zero modes map to H_B energy 4."
+    },
+    {
+      "id": "RZDP.EXCEPTIONAL_ZERO_SPLIT",
+      "repo": "AdrianLipa90/Relational-Zero-Decomposition-Principle",
+      "commit": "7953003448bf7c7dfa771afc95cb9cc25ee5665d",
+      "path": "research/BSD_CORRECTED_INTERPOLATION_EXCEPTIONAL_ZERO_V0_7.md",
+      "exact_relation": "ord(s_raw)=ord(E_exceptional)+ord(s_corrected)",
+      "consequence": "Raw p-adic zero multiplicity cannot be identified with corrected analytic/rank multiplicity before declared local-factor removal."
+    },
+    {
+      "id": "NOEMA.PHASE_ZERO_DOMAIN",
+      "repo": "AdrianLipa90/noema-phasenav-core",
+      "commit": "c49ec4f05894db59d164ed68c031d390feb3a724",
+      "path": "docs/moire_bivector_decoder_v0_1.md",
+      "exact_relation": "12/36 canonical normalized overlaps vanish exactly on the cited witness",
+      "consequence": "Zero overlap magnitude makes arg(overlap) undefined; zero amplitude is not phase=0."
+    },
+    {
+      "id": "RFC.NULLSPACE_ZERO_RESPONSE",
+      "repo": "AdrianLipa90/Relational-Field-Closure",
+      "commit": "f36e627ad9990f6ad5bc44d34e2e9aa40c3a6ca5",
+      "path": "formalism/RF_CHEMISTRY_CARRIER_SCALE_IDENTIFIABILITY_NOGO_V0_1.md",
+      "exact_relation": "J_rho=(1,1,-1) with a two-dimensional nullspace",
+      "consequence": "Zero first-order observable response along a null direction does not identify a unique zero latent displacement."
+    }
+  ],
+  "zero_record_contract": {
+    "required_fields": [
+      "operator_or_section_id",
+      "carrier",
+      "domain",
+      "zero_kind",
+      "multiplicity_or_dimension",
+      "comparison_map",
+      "provenance"
+    ],
+    "zero_kinds": [
+      "KERNEL_ZERO_MODE",
+      "SPECTRAL_ZERO",
+      "SECTION_ZERO",
+      "AMPLITUDE_ZERO",
+      "RESIDUAL_ZERO",
+      "NULLSPACE_RESPONSE_ZERO",
+      "REPRESENTATION_ZERO"
+    ],
+    "comparison_rule": "Before transporting a zero claim through map T, record the relevant preimage/image condition. Do not assume T(0)=0 or zero-set preservation unless proved for that map and zero kind.",
+    "factorization_rule": "For f=g*h, zero orders/multiplicities must be decomposed before assigning semantic meaning to the zero of f.",
+    "phase_rule": "AMPLITUDE_ZERO must route to phase UNDEFINED, not phase value zero.",
+    "identifiability_rule": "RESIDUAL_ZERO or RESPONSE_ZERO does not identify latent coordinates when the forward map has a nontrivial kernel."
+  },
+  "gremlin_live_review": {
+    "tether_status": "ACTIVE",
+    "source_event": "gremlin:whisper:sha256:7f3d5450873533db9ec11a9b832560cdae72b8cbd98af251b4c1b5f4bbc9c2e8",
+    "audit_event": "gremlin:whisper:sha256:812d1f429acabcb637f2b6c73d7b6bfea853a39b22b953a615d6a547d89ed0cc",
+    "route_species": [
+      "OWL",
+      "SPIDER",
+      "HOUND",
+      "MANTIS"
+    ],
+    "phase_attention_terms": [
+      "shortcuts",
+      "corresponds",
+      "overlap",
+      "cartan"
+    ],
+    "query_execution_authority": false
+  },
+  "graph_relations": [
+    {
+      "from": "FPDG_TYPED_ZERO_FIREWALL_V0_1",
+      "to": "XR.PHASE_DOMAIN_GATE",
+      "type": "PHASE_ZERO_IS_DOMAIN_SUBCASE",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "FPDG_TYPED_ZERO_FIREWALL_V0_1",
+      "to": "XR.IDENTIFIABILITY_RANK_GATE",
+      "type": "NULLSPACE_ZERO_IS_IDENTIFIABILITY_SUBCASE",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "INF.CARTAN_SUSY_ZERO_SPLIT",
+      "to": "FPDG_TYPED_ZERO_FIREWALL_V0_1",
+      "type": "EXACT_OPERATOR_MAP_EXAMPLE",
+      "promotion": "CANDIDATE_ONLY"
+    },
+    {
+      "from": "RZDP.EXCEPTIONAL_ZERO_SPLIT",
+      "to": "FPDG_TYPED_ZERO_FIREWALL_V0_1",
+      "type": "EXACT_FACTORIZATION_EXAMPLE",
+      "promotion": "CANDIDATE_ONLY"
+    }
+  ],
+  "test_targets": [
+    "Graph schemas: require typed zero metadata before equating or merging zero nodes from different repositories.",
+    "Crosswalk validators: reject implicit zero-preservation across non-identity maps without an explicit preimage/image rule.",
+    "Factorized analytic objects: separate known local/trivial/exceptional zero factors before rank/multiplicity comparison.",
+    "Phase APIs: distinguish amplitude zero from phase zero.",
+    "Inverse problems: distinguish zero residual from unique zero latent state."
+  ]
+}
