@@ -1,0 +1,72 @@
+{
+  "schema": "FPDG_PRETIME_PHASE_DOUBLE_COVER_V0_1",
+  "status": "NON_FEDERATED_CANDIDATE_ONLY",
+  "date": "2026-09-28",
+  "authority": {
+    "canon_allowed": false,
+    "main_mutation": false,
+    "candidate_only": true
+  },
+  "sources": {
+    "tir": {
+      "repo": "AdrianLipa90/The-Fundamental-Theory-of-Informational-Relations",
+      "branch": "formalize/pretemporal-stella-halfstep-hilbert-v0.1-20260928",
+      "path": "TIR/foundations/TIR_STELLA_PRESPACETIME_HALFSTEP_SUCCESSOR_V0_1.md",
+      "blob": "24d65a985e0c9b74c1bc9bb48d7b822334581b28"
+    },
+    "biontology": {
+      "repo": "AdrianLipa90/BIONTOLOGY",
+      "branch": "integration/relational-phase-v0.2-reconciled-20260928",
+      "path": "src/biontology/phase.py",
+      "blob": "94901bf3d4a98ef76743d7e46ccb9f677eeec3c0"
+    }
+  },
+  "theorem": {
+    "hypotheses": [
+      "finite cyclic phase clock Z_L with integer L>=1",
+      "independent binary sector Z_2"
+    ],
+    "carrier": "X_L=Z_L x Z_2",
+    "half_step": "H_L(r,0)=(r,1); H_L(r,1)=(r+1 mod L,0)",
+    "full_successor": "S_L(r,sigma)=(r+1 mod L,sigma)",
+    "identities": [
+      "H_L^2=S_L",
+      "ord(S_L)=L",
+      "ord(H_L)=2L"
+    ],
+    "interpretation": "H_L is the exact two-sector square-root lift of the finite cyclic successor. It provides an abstract half-step grading without assuming physical time."
+  },
+  "compatibility": {
+    "existing_biontology_clock": "The current phase-word graph remains defined on the coarse common clock Z_L. This theorem adds an optional doubled carrier; it does not silently double existing word/behavior periods.",
+    "tir_halfstep": "Finite cyclic quotient of the TIR doubled successor construction.",
+    "spin_half_turn": "DISTINCT_TYPED_OBJECT: TIR spinorial H_i^± obey (H_i^±)^2=-I; this theorem's H_L obeys H_L^2=S_L.",
+    "tetra_half": "q_3=1/2 remains an exact crosswalk/no-identity claim, not the proof of H_L."
+  },
+  "local_independent_replay": {
+    "status": "PASS",
+    "L_checked": "1..100",
+    "all_states_checked": true,
+    "identity": "H_L^2=S_L",
+    "order_result": "ord(S_L)=L and ord(H_L)=2L"
+  },
+  "gremlin_live_review": {
+    "tether_status": "ACTIVE",
+    "source_event": "gremlin:whisper:sha256:f708732b8276e7cb55f3051dfccb64281648ce98afb3bc53e11c594315ac625a",
+    "audit_event": "gremlin:whisper:sha256:bc29857f1f5c016d2b2fbc3e352468cff4f3b2edb2352871759703a4631dc6a8",
+    "route_species": [
+      "OWL"
+    ],
+    "phase_attention_terms": [
+      "sigma",
+      "hypotheses",
+      "determine",
+      "exact"
+    ],
+    "query_execution_authority": false
+  },
+  "boundary": [
+    "No physical time coordinate, duration, metric, velocity or clock calibration is derived.",
+    "No identity with spinorial half-turn operators is asserted.",
+    "No existing PhaseNav/BIONTOLOGY API is changed by this candidate crosswalk."
+  ]
+}
