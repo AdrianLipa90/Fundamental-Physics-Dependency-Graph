@@ -1,0 +1,166 @@
+{
+  "schema": "FPDG_ALGEBRA_PHASENAV_REDUCTION_MATRIX_V0_1",
+  "status": "NON_FEDERATED_CANDIDATE_ONLY",
+  "date": "2026-09-28",
+  "authority": {
+    "canon_allowed": false,
+    "main_mutation": false,
+    "candidate_only": true
+  },
+  "updated_sources": {
+    "algebra": {
+      "repo": "AdrianLipa90/Orbital-System-base",
+      "branch": "formalism/fractal-orbital-moire-hilbert-v0.11-20260928",
+      "base_status": "49 commits ahead of main, 0 behind at inspection",
+      "projector_spec_blob": "d84a48990f91e210a59c86804756b905a17de24a",
+      "projector_code_blob": "591db9868592c04fa7d39158f658164d1bd9cb9e",
+      "information_spec_blob": "778b72b29e8ead6ceb3c75594dacbc4eb1fbfd58",
+      "information_code_blob": "ef9665db4110e3e7ac965479c770e0c22a212cf1",
+      "validation_receipt_blob": "8abf3a5a0a2e26414ec731a003eb8000fbe9e29d"
+    },
+    "phasenav": {
+      "repo": "AdrianLipa90/noema-phasenav-core",
+      "branch": "formalism/fractal-moire-hilbert-36d-bridge-v0.14-20260928",
+      "base_status": "59 commits ahead of master, 0 behind at inspection",
+      "v13_spec_blob": "048e964c337ba58fcfde3cc0affb4a75dab0dcbb",
+      "v13_code_blob": "f110e417acebfa2cc846fa3ec21154d5a17cc346",
+      "v14_spec_blob": "508ff58a6579aabd2b13790b91d46563c15e76f8",
+      "v14_code_blob": "15552337173a0b9589d715dbab19d3a25a41ca52",
+      "validation_receipt_blob": "c2b2fd77e62774d530ca53d685c4a8dee1c1627b"
+    }
+  },
+  "exact_core": {
+    "averaging_projector": "Pi_H=(1/|H|) sum_{h in H} lambda_h",
+    "nested_defect": "Delta_HK=Pi_H-Pi_K",
+    "properties": [
+      "Delta*=Delta",
+      "Delta^2=Delta",
+      "Delta>=0",
+      "spectrum subset {0,1}"
+    ],
+    "relational_zero": "Delta_HK=0 iff H=K",
+    "chain": [
+      "Delta_02=Delta_01+Delta_12",
+      "Delta_01 Delta_12=Delta_12 Delta_01=0",
+      "rank Delta_02=rank Delta_01+rank Delta_12"
+    ],
+    "normalized_defect": "epsilon(H->K)=1-1/[K:H]",
+    "projector_state": "rho_H=Pi_H/Tr(Pi_H)",
+    "relative_entropy": "D(rho_K||rho_H)=ln[K:H]",
+    "information_chain": "D_02=D_01+D_12",
+    "survival": "s(H->K)=1/[K:H], s_02=s_01*s_12",
+    "defect_composition": "epsilon_02=epsilon_01+epsilon_12-epsilon_01*epsilon_12",
+    "phase_normalization": "I_24pi=ln[K:H]/(24*pi); binary enlargement gives kappa=ln2/(24*pi) under declared normalization"
+  },
+  "local_replay": {
+    "implementation": "independent local finite cyclic regular-representation control",
+    "cases": [
+      {
+        "chain": "5->15->30 in C30",
+        "idempotency_residual_max": 3.2e-16,
+        "orthogonality_residual": 1.31e-16,
+        "decomposition_residual": 0,
+        "ranks": [
+          4,
+          1,
+          5
+        ],
+        "information_additivity_residual": 0
+      },
+      {
+        "chain": "5->15->15 in C30",
+        "idempotency_residual_max": 3.2e-16,
+        "orthogonality_residual": 0,
+        "decomposition_residual": 0,
+        "ranks": [
+          4,
+          0,
+          4
+        ],
+        "information_additivity_residual": 0
+      },
+      {
+        "chain": "30->30->30 in C60",
+        "idempotency_residual_max": 0,
+        "orthogonality_residual": 0,
+        "decomposition_residual": 0,
+        "ranks": [
+          0,
+          0,
+          0
+        ],
+        "information_additivity_residual": 0
+      }
+    ]
+  },
+  "prior_gate_reduction": [
+    {
+      "gate": "XR.JOINT_SUPPORT_FIREWALL",
+      "new_status": "SOLVED_ON_NESTED_PROJECTOR_CHAIN__OPEN_OUTSIDE_DOMAIN",
+      "reason": "For one admitted nested subgroup chain, the common witness is the chain itself; defect composition and information composition are exact and orthogonal. Arbitrary non-nested or independently sourced channels still require a joint witness."
+    },
+    {
+      "gate": "XR.MULTICONTRAST_JOINT_GATE",
+      "new_status": "SIMPLIFIED_WHEN_CONTRASTS_COMPILE_TO_ONE_NESTED_CHAIN",
+      "reason": "ALL_OF bookkeeping can reduce to one typed chain receipt only when every contrast is represented by the same admitted nested projector context. Generic statistical multi-contrast claims remain joint gates."
+    },
+    {
+      "gate": "XR.TYPED_ZERO_FIREWALL",
+      "new_status": "SOLVED_FOR_RELATIONAL_PROJECTOR_ZERO__REMAINS_FOR_OTHER_ZERO_KINDS",
+      "reason": "Within the projector calculus, zero is exact and typed: Delta=0 iff subgroup equality. Spectral, section, amplitude, residual and nullspace zeros outside this operator family remain distinct."
+    },
+    {
+      "gate": "XR.PHASE_DOMAIN_GATE",
+      "new_status": "BYPASSED_FOR_RELATIONAL_ZERO_AND_INFORMATION__REMAINS_FOR_PHASE_OBSERVABLES",
+      "reason": "Relational zero, defect and information use projectors/ranks/indices and no arg(z). Any API that still exposes a phase from a complex carrier must retain the nonzero-amplitude domain guard."
+    },
+    {
+      "gate": "XR.IDENTIFIABILITY_RANK_GATE",
+      "new_status": "SIMPLIFIED_FOR_EXACT_SUBGROUP_STRUCTURE__PHYSICAL_INVERSE_STILL_OPEN",
+      "reason": "Full upstream projectors and exact ranks distinguish admitted subgroup-defect structure without fitting latent continuous parameters. PhaseNav intentionally transports invariants plus source witness, not an inverse physical realization."
+    },
+    {
+      "gate": "XR.ONE_WAY_ADAPTER_GATE",
+      "new_status": "CONFIRMED_BOUNDARY_NOT_SOLVED",
+      "reason": "PhaseNav v0.13/v0.14 explicitly stores full operators upstream and carries verified invariants in 36D; this is a typed forward receipt, not an inverse equivalence."
+    },
+    {
+      "gate": "XR.REPRESENTATION_PHYSICAL_SPLIT",
+      "new_status": "CONFIRMED_BOUNDARY_NOT_SOLVED",
+      "reason": "Both updated algebra and PhaseNav explicitly keep physical-observable/thermodynamic interpretation OPEN."
+    },
+    {
+      "gate": "XR.EXECUTABLE_NOT_AUTHORITY_FIREWALL",
+      "new_status": "CONFIRMED_BOUNDARY_NOT_SOLVED",
+      "reason": "Exact executable operator mathematics still grants no physical or canonical authority."
+    },
+    {
+      "gate": "XR.TEMPORAL_TOPOLOGY_AUTHORITY",
+      "new_status": "UNAFFECTED",
+      "reason": "Repository temporal provenance is orthogonal to the new algebra."
+    },
+    {
+      "gate": "XR.FROZEN_SOURCE_NULL_GATE",
+      "new_status": "UNAFFECTED_AS_EMPIRICAL_VALIDATION_PATTERN",
+      "reason": "Exact internal algebra does not replace frozen-source/null controls for external attribution."
+    }
+  ],
+  "gremlin_live_review": {
+    "tether_status": "ACTIVE",
+    "source_event": "gremlin:whisper:sha256:3e5feb9685cf10e5c491fe6a8c78f769fde0dcd499728e23308956df19f5ca9f",
+    "audit_event": "gremlin:whisper:sha256:88a45030647ac2fdf9a2ad3acb2cd624410869e1b0a01bbfad0a9d0647027b54",
+    "route_species": [
+      "OWL",
+      "SPIDER",
+      "RAVEN"
+    ],
+    "phase_attention_terms": [
+      "operator",
+      "information",
+      "flattening",
+      "phasenav"
+    ],
+    "query_execution_authority": false
+  },
+  "conclusion": "The update converts several earlier graph-level cautions into exact operator identities on the nested-subgroup projector domain. It does not erase domain, provenance or physical-binding boundaries."
+}
