@@ -1,0 +1,128 @@
+{
+  "schema": "FPDG_JOINT_DEPENDENCY_LAYER_V0_1",
+  "status": "NON_FEDERATED_CANDIDATE_ONLY",
+  "date": "2026-09-28",
+  "authority": {
+    "canon_allowed": false,
+    "main_mutation": false,
+    "promoted_graph_semantics_unchanged": true
+  },
+  "motivation": {
+    "observed_gap": "canonical FPDG stores binary edges and impact traversal is edge-local; repeated source contracts require ALL_OF/common-witness semantics",
+    "current_manual_pattern": "special intermediate bundle/gate nodes encode conjunction ad hoc",
+    "proposal": "represent joint prerequisites explicitly as candidate joint-dependency records or compile them deterministically to synthetic AND nodes"
+  },
+  "joint_dependencies": [
+    {
+      "joint_id": "JD.TIR.PHYSICAL_REALIZATION_BUNDLE",
+      "semantics": "ALL_OF_SAME_CONTEXT",
+      "members": [
+        "production spatial capture",
+        "production matching capture"
+      ],
+      "target": "TIR.SPACETIME.PHYSICAL_REALIZATION_BUNDLE_V02",
+      "witness": "same physical realization id and receipt",
+      "source": {
+        "repo": "AdrianLipa90/Fundamental-Physics-Dependency-Graph",
+        "path": "interfaces/cross_repo_interfaces.yaml",
+        "main_observation": "source_bundle_gate: SAME_PHYSICAL_REALIZATION_ID_AND_RECEIPT"
+      },
+      "promotion": "CANDIDATE_ONLY_SCHEMA_EXAMPLE"
+    },
+    {
+      "joint_id": "JD.PRIMES.TWO_TARGET_SUPPORT",
+      "semantics": "ALL_OF_SHARED_WITNESS",
+      "members": [
+        "coordinate h support",
+        "coordinate zeta support"
+      ],
+      "target": "simultaneous two-target support",
+      "witness": "one synchronized exponent/state or an admitted rank-two subgroup witness",
+      "source": {
+        "repo": "AdrianLipa90/On-Primes",
+        "commit": "bc1e9a7a1d4c1ee94b0ccec3ed6211573dec1ceb",
+        "path": "proofs/ARPL_TORUS_GENEROUS_PRIME_OBSTRUCTION_V0_1.md"
+      },
+      "promotion": "CANDIDATE_ONLY_SCHEMA_EXAMPLE"
+    },
+    {
+      "joint_id": "JD.DNA.THREE_CONTRAST_GATE",
+      "semantics": "ALL_OF_PREREGISTERED",
+      "members": [
+        "phase_34 observed > even_34 observed",
+        "phase_34 observed > phase_mean observed",
+        "phase_34 observed > phase_34 sequence_shuffle_null"
+      ],
+      "target": "three-quarter phase signal PASS",
+      "witness": "all three preregistered confidence-interval gates pass after across-budget aggregation",
+      "source": {
+        "repo": "AdrianLipa90/Origins-DNA",
+        "commit": "8f273dbd75da9a4a455cc8d165d7d4cafe375c32",
+        "path": "docs/CAUSAL_THREE_QUARTER_PROTOCOL_AMENDMENT_001.md"
+      },
+      "promotion": "CANDIDATE_ONLY_SCHEMA_EXAMPLE"
+    },
+    {
+      "joint_id": "JD.NOEMA.MEMORY_CONSOLIDATION",
+      "semantics": "ALL_OF_SAME_CONTEXT_AND_ACKED",
+      "members": [
+        "source episodic envelope 1",
+        "source episodic envelope 2+"
+      ],
+      "target": "derived semantic envelope",
+      "witness": "same subject, same generation, every source present and ACCEPTED-ACK bound",
+      "source": {
+        "repo": "AdrianLipa90/noema-phasenav-core",
+        "commit": "18e64e8e82b2e5dacea982753a59e27526bf69b7",
+        "path": "docs/memory_consolidation_retention_v01.md"
+      },
+      "promotion": "CANDIDATE_ONLY_SCHEMA_EXAMPLE"
+    },
+    {
+      "joint_id": "JD.PNCS.LOCAL_IDENTIFIABILITY",
+      "semantics": "ALL_OF_NUMERIC_CONSTRAINTS",
+      "members": [
+        "jacobian_rank >= cycle_rank",
+        "fisher_rank >= cycle_rank"
+      ],
+      "target": "local fully_identifiable packet state",
+      "witness": "both rank inequalities on the same packet/provenance context",
+      "source": {
+        "repo": "AdrianLipa90/PhaseNav-Natural-Coding-System",
+        "commit": "b4401f68a2c01cebf52037f95a4f7f17629d7bf2",
+        "path": "spec/PNCS_RELATIONAL_OBSERVATION_PACKET_V0_1.md"
+      },
+      "scope_note": "local packet/runtime contract only; not a theorem of global identifiability",
+      "promotion": "CANDIDATE_ONLY_SCHEMA_EXAMPLE"
+    }
+  ],
+  "compilation_candidate": {
+    "strategy": "SYNTHETIC_AND_NODE",
+    "example": "A + B --joint witness--> AND[A,B,witness] -> target",
+    "requirements": [
+      "joint node has content-addressed member set",
+      "witness predicate/version is explicit",
+      "all members must be satisfied in one declared context",
+      "candidate/promoted authority remains typed",
+      "impact traversal from any member reaches target through the joint node",
+      "target cannot be marked satisfied by one incoming member alone"
+    ]
+  },
+  "gremlin_adversarial_review": {
+    "source_event": "gremlin:whisper:sha256:e87fedc488aaab11140e38f2f2ea694e0bc132c97366b0dd45f259cb616fcd6c",
+    "audit_event": "gremlin:whisper:sha256:8aecedf0566d149dd3cc4b382e33b65286cbb124c1191d4999c50eb9aa2f7914",
+    "route_species": [
+      "OWL",
+      "RAVEN",
+      "SPIDER",
+      "HOUND"
+    ],
+    "phase_attention_terms": [
+      "representation",
+      "rank-raising",
+      "constraints",
+      "independent"
+    ],
+    "hound_tightening": "rank conditions are scoped as local/necessary contract conditions unless a source proves stronger global identifiability"
+  }
+}
