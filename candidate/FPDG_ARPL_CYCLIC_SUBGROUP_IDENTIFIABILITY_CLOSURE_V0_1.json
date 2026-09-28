@@ -1,0 +1,86 @@
+{
+  "schema": "FPDG_ARPL_CYCLIC_SUBGROUP_IDENTIFIABILITY_CLOSURE_V0_1",
+  "status": "NON_FEDERATED_CANDIDATE_ONLY",
+  "date": "2026-09-28",
+  "authority": {
+    "canon_allowed": false,
+    "main_mutation": false,
+    "candidate_only": true
+  },
+  "source": {
+    "repo": "AdrianLipa90/On-Primes",
+    "branch": "research/arpl-relational-zero-exposure-v0.1-20260928",
+    "proof_path": "proofs/ARPL_RELATIONAL_ZERO_EXPOSURE_OPERATORS_V0_1.md",
+    "proof_blob": "c957b54ccbc6f444d5027bb3639d39f0274d4fb0",
+    "implementation_path": "src/on_primes/relational_zero_exposure.py",
+    "implementation_blob": "ceabb7548586003fc2b4f41df2c445204eb1706c",
+    "source_scope": "finite cyclic ARPL residue fibres"
+  },
+  "theorem": {
+    "statement": "In a finite cyclic group G of order N, for each divisor d of N there is exactly one subgroup of order d.",
+    "arpl_consequence": "For admitted g0 | gh | ga | N, the tuple (N,g0,gh,ga) uniquely identifies the nested subgroup chain Gamma0 <= Gamma_h <= Gamma_hzeta inside the declared cyclic fibre.",
+    "element_order_compiler": "gh=lcm(ord(4),ord(beta_h)); ga=lcm(gh,ord(beta_zeta))",
+    "projector_consequence": "The chain uniquely determines Pi_0, Pi_h, Pi_hzeta and hence Delta_h, Delta_zeta, Delta_total.",
+    "information_consequence": "Ranks, normalized defect, survival and Umegaki information are then exact functions of the subgroup orders."
+  },
+  "controls": [
+    {
+      "ambient_order": 30,
+      "element_orders": [
+        5,
+        15,
+        5
+      ],
+      "compiled_orders": [
+        5,
+        15,
+        15
+      ],
+      "defect_ranks": [
+        4,
+        0,
+        4
+      ],
+      "relational_zero": false
+    },
+    {
+      "ambient_order": 60,
+      "element_orders": [
+        30,
+        10,
+        30
+      ],
+      "compiled_orders": [
+        30,
+        30,
+        30
+      ],
+      "defect_ranks": [
+        0,
+        0,
+        0
+      ],
+      "relational_zero": true
+    }
+  ],
+  "reduction": {
+    "prior_gate": "XR.IDENTIFIABILITY_RANK_GATE",
+    "status": "SOLVED_FOR_DISCRETE_ARPL_SUBGROUP_CHAIN__PHYSICAL_SOURCE_INVERSE_REMAINS_OPEN",
+    "exact_boundary": "This identifies the algebraic subgroup chain in the finite cyclic fibre. It does not identify a physical carrier, experimental source, continuum latent parameter, or inverse scientific model."
+  },
+  "gremlin_live_review": {
+    "tether_status": "ACTIVE",
+    "source_event": "gremlin:whisper:sha256:2da88fbfaf1ba902c8b20c734b39f6d1625946ca7e4d6a86e982b7adde1b790b",
+    "audit_event": "gremlin:whisper:sha256:736bda6011e9c093357b02fb5f9c96d6b9c8e4a20bfcfff10b304764cebd71c8",
+    "route_species": [
+      "OWL"
+    ],
+    "phase_attention_terms": [
+      "subgroup",
+      "constructs",
+      "element",
+      "cyclic"
+    ],
+    "query_execution_authority": false
+  }
+}
